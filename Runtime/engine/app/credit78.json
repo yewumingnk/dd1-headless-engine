@@ -1,0 +1,14 @@
+{
+ "record": [],
+ "progress": [
+  "loot_origin",
+  "countable"
+ ],
+ "drop": [
+  "loot_origin"
+ ],
+ "shard": [
+  "loot_origin",
+  "countable"
+ ]
+}

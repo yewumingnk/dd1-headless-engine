@@ -1,0 +1,44 @@
+{
+  "terminal": [
+    "plot_darkest_dungeon_4"
+  ],
+  "boss_lines": {
+    "plot_darkest_dungeon_4": 42
+  },
+  "completed_start": [
+    "plot_tutorial_crypts"
+  ],
+  "retire_zones": [
+    "darkestdungeon"
+  ],
+  "events": {
+    "trinket_retention_add_from_storage": "plot_crow_trinket"
+  },
+  "return_policy": "strict",
+  "teleport_destination": "room",
+  "map_content": {
+    "8": "hunger",
+    "3": "trap",
+    "4": "obstacle",
+    "7": "curio",
+    "9": "curio",
+    "13": "door"
+  },
+  "props": {
+    "-186379911": "ancestors_knapsack",
+    "-1273372903": "incursion_knapsack",
+    "798408319": "crate",
+    "1856562334": "travellers_tent",
+    "283272093": "heirloom_chest",
+    "163014735": "thanks_chest",
+    "-2122369512": "tutorial_key",
+    "-817151165": "tutorial_food",
+    "-816853549": "tutorial_holy",
+    "1645838743": "sconce",
+    "824803909": "travellers_tent_tutorial",
+    "1807405922": "open_grave"
+  },
+  "event_types": {
+    "trinket_retention_add_from_storage": "storage_loss"
+  }
+}

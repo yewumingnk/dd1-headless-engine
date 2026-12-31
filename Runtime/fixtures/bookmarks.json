@@ -1,0 +1,215 @@
+{
+ "seed": 67,
+ "route": [
+  [
+   "move",
+   "coAB/0"
+  ],
+  [
+   "move",
+   "coAB/1"
+  ],
+  [
+   "move",
+   "coAB/2"
+  ],
+  [
+   "battle"
+  ],
+  [
+   "skill",
+   2,
+   "sk_f478d82e1789a14e7a8fcad817303e3d7e97d6bb8bf99cb77820a053e455daa8",
+   101
+  ],
+  [
+   "skill",
+   1,
+   "sk_7f3ccfcbe362956fd71d39a53190123c81ab7118548dbfccf920484aa06abcb0",
+   101
+  ],
+  [
+   "skill",
+   2,
+   "sk_f478d82e1789a14e7a8fcad817303e3d7e97d6bb8bf99cb77820a053e455daa8",
+   101
+  ],
+  [
+   "skill",
+   1,
+   "sk_7f3ccfcbe362956fd71d39a53190123c81ab7118548dbfccf920484aa06abcb0",
+   101
+  ],
+  [
+   "take",
+   "item/2"
+  ],
+  [
+   "move",
+   "coAB/3"
+  ],
+  [
+   "move",
+   "coAB/4"
+  ],
+  [
+   "touch",
+   "roster/1",
+   ""
+  ],
+  [
+   "take",
+   "item/3"
+  ],
+  [
+   "take",
+   "item/4"
+  ],
+  [
+   "move",
+   "coAB/5"
+  ],
+  [
+   "move",
+   "rooB/0"
+  ],
+  [
+   "battle"
+  ],
+  [
+   "skill",
+   2,
+   "sk_f478d82e1789a14e7a8fcad817303e3d7e97d6bb8bf99cb77820a053e455daa8",
+   102
+  ],
+  [
+   "skill",
+   1,
+   "sk_7f3ccfcbe362956fd71d39a53190123c81ab7118548dbfccf920484aa06abcb0",
+   102
+  ],
+  [
+   "skill",
+   2,
+   "sk_f478d82e1789a14e7a8fcad817303e3d7e97d6bb8bf99cb77820a053e455daa8",
+   102
+  ],
+  [
+   "skill",
+   1,
+   "sk_7f3ccfcbe362956fd71d39a53190123c81ab7118548dbfccf920484aa06abcb0",
+   102
+  ],
+  [
+   "skill",
+   2,
+   "sk_f478d82e1789a14e7a8fcad817303e3d7e97d6bb8bf99cb77820a053e455daa8",
+   102
+  ],
+  [
+   "skill",
+   1,
+   "sk_7f3ccfcbe362956fd71d39a53190123c81ab7118548dbfccf920484aa06abcb0",
+   102
+  ],
+  [
+   "skill",
+   2,
+   "sk_f478d82e1789a14e7a8fcad817303e3d7e97d6bb8bf99cb77820a053e455daa8",
+   102
+  ],
+  [
+   "skill",
+   1,
+   "sk_7f3ccfcbe362956fd71d39a53190123c81ab7118548dbfccf920484aa06abcb0",
+   102
+  ],
+  [
+   "skill",
+   1,
+   "sk_876829c0e194b5c745fb359085e691dcd75d275d256388408dff76d72ab57a25",
+   1
+  ],
+  [
+   "skill",
+   2,
+   "sk_63e4aec21cc9f89529ffe03f7746419b237a0c470579549bd2ad89249a82291f",
+   103
+  ],
+  [
+   "skill",
+   2,
+   "sk_63e4aec21cc9f89529ffe03f7746419b237a0c470579549bd2ad89249a82291f",
+   103
+  ],
+  [
+   "skill",
+   1,
+   "sk_7f3ccfcbe362956fd71d39a53190123c81ab7118548dbfccf920484aa06abcb0",
+   102
+  ],
+  [
+   "skill",
+   2,
+   "sk_f478d82e1789a14e7a8fcad817303e3d7e97d6bb8bf99cb77820a053e455daa8",
+   103
+  ],
+  [
+   "skill",
+   1,
+   "sk_7f3ccfcbe362956fd71d39a53190123c81ab7118548dbfccf920484aa06abcb0",
+   103
+  ],
+  [
+   "take",
+   "item/5"
+  ],
+  [
+   "take",
+   "item/6"
+  ],
+  [
+   "take",
+   "item/7"
+  ],
+  [
+   "leave"
+  ],
+  [
+   "finish"
+  ],
+  [
+   "return"
+  ],
+  [
+   "calendar"
+  ],
+  [
+   "open"
+  ]
+ ],
+ "bookmarks": {
+  "0": {
+   "length": 0
+  },
+  "4": {
+   "length": 4
+  },
+  "8": {
+   "length": 8
+  },
+  "11": {
+   "length": 11
+  },
+  "36": {
+   "length": 36
+  },
+  "39": {
+   "length": 39
+  },
+  "dlc": {
+   "length": 39,
+   "allModules": true
+  }
+ }
+}

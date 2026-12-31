@@ -1,0 +1,67 @@
+[
+ {
+  "layer": "color_of_madness",
+  "site": "nomad_wagon",
+  "currency": "shard",
+  "capacity": 26,
+  "offers": {
+   "com_lens_of_comet": 25,
+   "com_occ_elder_sign": 25,
+   "com_maa_mirror_shield": 75,
+   "com_ves_heretical_passages": 70,
+   "com_pd_ashen_distillation": 45,
+   "com_ant_smoking_skull": 45,
+   "com_bh_mask_of_timeless": 75,
+   "com_jes_dirge_for_devoured": 60,
+   "com_abom_broken_key": 30,
+   "com_grv_huskclaw_toxin": 80,
+   "com_hwy_crystalline_gunpowder": 90,
+   "com_hnd_huskfang_whistle": 70,
+   "com_lep_crystalized_amulet": 80,
+   "com_sb_spectral_speartip": 65,
+   "com_flag_acidic_husk_ichor": 65,
+   "com_comet_seed_pendant": 65,
+   "com_comet_cluster_pendant": 100,
+   "com_msk_icosahedric_balls": 150,
+   "rw_sunstone_inert": 25,
+   "duelist_phantom_wit": 200,
+   "com_cru_non_euclidean_hilt": 200,
+   "com_arb_keening_bolts": 170,
+   "com_hel_thirsting_blade": 120,
+   "com_coat_many_colours": 180,
+   "com_millers_pipe": 180
+  },
+  "exchange": [
+   {
+    "exchange_from_type": "shard",
+    "exchange_from_amount": 3,
+    "exchange_to_type": "bust",
+    "exchange_to_amount": 1
+   },
+   {
+    "exchange_from_type": "shard",
+    "exchange_from_amount": 6,
+    "exchange_to_type": "portrait",
+    "exchange_to_amount": 1
+   },
+   {
+    "exchange_from_type": "shard",
+    "exchange_from_amount": 3,
+    "exchange_to_type": "deed",
+    "exchange_to_amount": 1
+   },
+   {
+    "exchange_from_type": "shard",
+    "exchange_from_amount": 3,
+    "exchange_to_type": "crest",
+    "exchange_to_amount": 2
+   }
+  ],
+  "source": {
+   "dlc/735730_color_of_madness/campaign/heirloom_exchange/com.heirloom_exchange.json": "cff6b61f3286ea249ac8eda194850e68122d6e1169fdb8529f967244bcb003da",
+   "dlc/735730_color_of_madness/campaign/town/buildings/nomad_wagon/com.nomad_wagon.building.json": "3d1c5f5dabf64b298987b409448c88722737fc132b7433d2b60128a09479c64f",
+   "dlc/735730_color_of_madness/trinkets/com.entries.trinkets.json": "b1f4bd6519262af4f0a6f79ab267975144e7f2daf85916ce450ea3438387f790",
+   "dlc/735730_color_of_madness/trinkets/special_com.entries.trinkets.json": "fd097ea6e116882f9b8fc1983c8c4358eb6a3482fddcd7e8c44b5e3c86cb37ed"
+  }
+ }
+]

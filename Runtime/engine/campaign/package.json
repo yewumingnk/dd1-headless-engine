@@ -1,0 +1,3366 @@
+{
+ "transit": {
+  "rooms": true,
+  "excludeOrigin": true,
+  "retain": true,
+  "visibility": "visible",
+  "allowVisited": true,
+  "allowUnvisited": true,
+  "keepTimed": true
+ },
+ "wallet": {
+  "gold": 0,
+  "bust": 10,
+  "portrait": 10,
+  "deed": 10,
+  "crest": 20
+ },
+ "roster": {
+  "nextGuid": 5,
+  "heroes": {
+   "1": {
+    "roster.status": 1,
+    "roster.missing_duration": 0,
+    "roster.story_variation": 0,
+    "roster.missing_from": 0,
+    "roster.building_name": "",
+    "actor": {
+     "name_id": "hero_name_reynauld",
+     "current_hp": 33,
+     "stunned": 0,
+     "ranks": 1,
+     "combat_ready": false,
+     "damage_source": "",
+     "damage_source_type": 0,
+     "damage_type": 0,
+     "buff_group": {}
+    },
+    "heroClass": "crusader",
+    "resolveXp": 0,
+    "stress": 10,
+    "weapon_rank": 0,
+    "armour_rank": 0,
+    "affliction_severity": 0,
+    "affliction_type_id": "",
+    "quirks": {
+     "warrior_of_light": {
+      "is_new": false,
+      "is_locked": false,
+      "mission_count": 0
+     },
+     "kleptomaniac": {
+      "is_new": false,
+      "is_locked": false,
+      "mission_count": 0
+     },
+     "god_fearing": {
+      "is_new": false,
+      "is_locked": false,
+      "mission_count": 0
+     }
+    },
+    "skills": {
+     "selected_combat_skills": {
+      "smite": 0,
+      "zealous_accusation": 0,
+      "stunning_blow": 0,
+      "bulwark_of_faith": 0
+     },
+     "selected_camping_skills": {
+      "encourage": 0,
+      "stand_tall": 0,
+      "zealous_speech": 0
+     }
+    },
+    "trinkets": {
+     "system_config_type": "hero_equipped_trinkets",
+     "items": {}
+    }
+   },
+   "2": {
+    "roster.status": 1,
+    "roster.missing_duration": 0,
+    "roster.story_variation": 0,
+    "roster.missing_from": 0,
+    "roster.building_name": "",
+    "actor": {
+     "name_id": "hero_name_dismas",
+     "current_hp": 23,
+     "stunned": 0,
+     "ranks": 2,
+     "combat_ready": false,
+     "damage_source": "",
+     "damage_source_type": 0,
+     "damage_type": 0,
+     "buff_group": {}
+    },
+    "heroClass": "highwayman",
+    "resolveXp": 0,
+    "stress": 10,
+    "weapon_rank": 0,
+    "armour_rank": 0,
+    "affliction_severity": 0,
+    "affliction_type_id": "",
+    "quirks": {
+     "hard_noggin": {
+      "is_new": false,
+      "is_locked": false,
+      "mission_count": 0
+     },
+     "known_cheat": {
+      "is_new": false,
+      "is_locked": false,
+      "mission_count": 0
+     },
+     "quick_reflexes": {
+      "is_new": false,
+      "is_locked": false,
+      "mission_count": 0
+     }
+    },
+    "skills": {
+     "selected_combat_skills": {
+      "opened_vein": 0,
+      "pistol_shot": 0,
+      "grape_shot_blast": 0,
+      "take_aim": 0
+     },
+     "selected_camping_skills": {
+      "first_aid": 0,
+      "clean_guns": 0,
+      "bandits_sense": 0
+     }
+    },
+    "trinkets": {
+     "system_config_type": "hero_equipped_trinkets",
+     "items": {}
+    }
+   }
+  },
+  "last_party": {
+   "last_party_guids": [
+    -1,
+    -1,
+    2,
+    1
+   ]
+  }
+ },
+ "party": {
+  "torchlight": 100,
+  "IsMovingLeft()": false,
+  "retreat_room": "rooA",
+  "heroes": [
+   1,
+   2
+  ],
+  "start_heroes_size": 4,
+  "scoutChance_all": 0.33,
+  "scoutModifier_all": 0,
+  "inventory": {
+   "system_config_type": "raid",
+   "items": {
+    "0": {
+     "id": "",
+     "type": "provision",
+     "amount": 2
+    }
+   },
+   "hunger_room_buffer": 2
+  }
+ },
+ "road": {
+  "rule": {
+   "id": "tutorial",
+   "has_achievement": true,
+   "dungeon_level": 0,
+   "quest": {
+    "id": "tutorial",
+    "is_plot_quest": true,
+    "type": "explore",
+    "dungeon": "weald",
+    "difficulty": 1,
+    "length": 1,
+    "goal_ids": [
+     "tutorial_final_room"
+    ],
+    "completion_reward": {
+     "resolve_xp": 2,
+     "items_definition": {
+      "system_config_type": "quest_rewards",
+      "items": {
+       "0": {
+        "id": "",
+        "type": "gold",
+        "amount": 5000
+       },
+       "1": {
+        "id": "crest",
+        "type": "heirloom",
+        "amount": 0
+       },
+       "2": {
+        "id": "deed",
+        "type": "heirloom",
+        "amount": 0
+       }
+      }
+     }
+    },
+    "explore_room": {
+     "explored_room_count": 1,
+     "target_room_count": 8
+    },
+    "town_progression_goals": {},
+    "map_name": "start"
+   },
+   "additional_trinket_completion_rewards": [],
+   "is_progression": true,
+   "is_repeatable": false,
+   "has_statue_contents": true,
+   "completion_dungeon_xp": false,
+   "is_town_progression_goals_enabled": true,
+   "can_retreat": false,
+   "retreat_always_from_raid": false,
+   "retreat_party_kill_count": 0,
+   "is_surprise_enabled": false,
+   "is_scouting_enabled": false,
+   "is_stall_enabled": false,
+   "is_roster_stress_cleared_on_completion": false,
+   "roster_buff_on_failure_minimum_party_resolve_level": 0,
+   "upgrade_tags_to_remove_on_ignore": [],
+   "upgrade_tags_to_remove_on_failure": [],
+   "roster_buffs_to_apply_on_failure": [],
+   "party_quirks_to_apply_on_completion": [],
+   "party_quirks_to_apply_on_failure": [],
+   "trinket_retention_minimum_rarity": "",
+   "trinket_retention_count": 0,
+   "has_quest_select_warnings": true,
+   "has_provision_warnings": true,
+   "suggested_trinkets": [],
+   "additional_provisions": {
+    "system_config_type": "quest_provision",
+    "items": {}
+   }
+  },
+  "pool": "weald.1",
+  "aliases": {
+   "tutorial_1": "dd1r1_eb83fd95c41fd991be3ac05780a92c18",
+   "tutorial_2": "dd1r1_9ebac9396949a6b32755ced1606509df"
+  }
+ },
+ "sequence": [
+  "tutorial",
+  "plot_tutorial_crypts"
+ ],
+ "drops": {
+  "ancestor_big_D": [],
+  "ancestor_flawed_D": [],
+  "ancestor_heart_D": [],
+  "ancestor_nebula_D": [],
+  "ancestor_perfect_D": [],
+  "ancestor_pod_D": [],
+  "ancestor_small_D": [],
+  "brigand_barrel_D": [],
+  "brigand_cannon_A": [
+   [
+    "T",
+    2
+   ]
+  ],
+  "brigand_cannon_B": [
+   [
+    "T",
+    2
+   ],
+   [
+    "BLUEPRINT",
+    1
+   ]
+  ],
+  "brigand_cannon_C": [
+   [
+    "T",
+    2
+   ],
+   [
+    "BLUEPRINT",
+    1
+   ]
+  ],
+  "brigand_fuseman_A": [],
+  "brigand_fuseman_B": [],
+  "brigand_fuseman_C": [],
+  "brigand_sapper_D": [
+   [
+    "T",
+    2
+   ]
+  ],
+  "cauldron_empty_A": [],
+  "cauldron_empty_B": [],
+  "cauldron_empty_C": [],
+  "cauldron_full_A": [],
+  "cauldron_full_B": [],
+  "cauldron_full_C": [],
+  "cell_battle_D": [],
+  "cell_white_D": [],
+  "collector_A": [
+   [
+    "COLLECTOR",
+    1
+   ]
+  ],
+  "collector_B": [
+   [
+    "COLLECTOR",
+    1
+   ]
+  ],
+  "collector_C": [
+   [
+    "COLLECTOR",
+    1
+   ]
+  ],
+  "collector_battle_A": [],
+  "collector_battle_B": [],
+  "collector_battle_C": [],
+  "collector_protect_A": [],
+  "collector_protect_B": [],
+  "collector_protect_C": [],
+  "collector_shaman_A": [],
+  "collector_shaman_B": [],
+  "collector_shaman_C": [],
+  "corpse_large_D": [],
+  "crow_A": [],
+  "crow_B": [],
+  "crow_C": [],
+  "crow_D": [],
+  "cultist_harpy_D": [],
+  "cultist_orgiastic_D": [],
+  "cultist_shrouded_D": [],
+  "cyst_D": [],
+  "drowned_anchor_A": [],
+  "drowned_anchor_B": [],
+  "drowned_anchor_C": [],
+  "drowned_anchored_A": [],
+  "drowned_anchored_B": [],
+  "drowned_anchored_C": [],
+  "drowned_captain_A": [
+   [
+    "T",
+    2
+   ]
+  ],
+  "drowned_captain_B": [
+   [
+    "T",
+    2
+   ],
+   [
+    "BLUEPRINT",
+    1
+   ]
+  ],
+  "drowned_captain_C": [
+   [
+    "T",
+    2
+   ],
+   [
+    "BLUEPRINT",
+    1
+   ]
+  ],
+  "drowned_pirate_A": [
+   [
+    "A",
+    1
+   ]
+  ],
+  "drowned_pirate_B": [
+   [
+    "A",
+    1
+   ]
+  ],
+  "errant_flesh_bat_D": [],
+  "errant_flesh_dog_D": [],
+  "formless_guard_A": [
+   [
+    "A",
+    1
+   ]
+  ],
+  "formless_guard_B": [
+   [
+    "A",
+    1
+   ]
+  ],
+  "formless_guard_C": [
+   [
+    "A",
+    1
+   ]
+  ],
+  "formless_melee_A": [
+   [
+    "A",
+    1
+   ]
+  ],
+  "formless_melee_B": [
+   [
+    "A",
+    1
+   ]
+  ],
+  "formless_melee_C": [
+   [
+    "A",
+    1
+   ]
+  ],
+  "formless_ranged_A": [
+   [
+    "A",
+    1
+   ]
+  ],
+  "formless_ranged_B": [
+   [
+    "A",
+    1
+   ]
+  ],
+  "formless_ranged_C": [
+   [
+    "A",
+    1
+   ]
+  ],
+  "formless_weak_A": [
+   [
+    "A",
+    1
+   ]
+  ],
+  "formless_weak_B": [
+   [
+    "A",
+    1
+   ]
+  ],
+  "formless_weak_C": [
+   [
+    "A",
+    1
+   ]
+  ],
+  "hag_A": [
+   [
+    "T",
+    2
+   ]
+  ],
+  "hag_B": [
+   [
+    "T",
+    2
+   ],
+   [
+    "BLUEPRINT",
+    1
+   ]
+  ],
+  "hag_C": [
+   [
+    "T",
+    2
+   ],
+   [
+    "BLUEPRINT",
+    1
+   ]
+  ],
+  "necromancer_A": [
+   [
+    "T",
+    2
+   ]
+  ],
+  "necromancer_B": [
+   [
+    "T",
+    2
+   ],
+   [
+    "BLUEPRINT",
+    1
+   ]
+  ],
+  "necromancer_C": [
+   [
+    "T",
+    2
+   ],
+   [
+    "BLUEPRINT",
+    1
+   ]
+  ],
+  "nest_A": [
+   [
+    "NEST_A",
+    1
+   ]
+  ],
+  "nest_B": [
+   [
+    "NEST_B",
+    1
+   ]
+  ],
+  "nest_C": [
+   [
+    "NEST_C",
+    1
+   ]
+  ],
+  "pew_large_A": [
+   [
+    "PEW",
+    1
+   ]
+  ],
+  "pew_large_B": [
+   [
+    "PEW",
+    1
+   ]
+  ],
+  "pew_large_C": [
+   [
+    "PEW",
+    1
+   ]
+  ],
+  "pew_medium_A": [
+   [
+    "PEW",
+    1
+   ]
+  ],
+  "pew_medium_B": [
+   [
+    "PEW",
+    1
+   ]
+  ],
+  "pew_medium_C": [
+   [
+    "PEW",
+    1
+   ]
+  ],
+  "pew_small_A": [
+   [
+    "PEW",
+    1
+   ]
+  ],
+  "pew_small_B": [
+   [
+    "PEW",
+    1
+   ]
+  ],
+  "pew_small_C": [
+   [
+    "PEW",
+    1
+   ]
+  ],
+  "prophet_A": [
+   [
+    "T",
+    2
+   ]
+  ],
+  "prophet_B": [
+   [
+    "T",
+    2
+   ],
+   [
+    "BLUEPRINT",
+    1
+   ]
+  ],
+  "prophet_C": [
+   [
+    "T",
+    2
+   ],
+   [
+    "BLUEPRINT",
+    1
+   ]
+  ],
+  "shambler_A": [
+   [
+    "SHAMBLER",
+    1
+   ],
+   [
+    "B",
+    3
+   ],
+   [
+    "T",
+    1
+   ]
+  ],
+  "shambler_B": [
+   [
+    "SHAMBLER",
+    1
+   ],
+   [
+    "B",
+    3
+   ],
+   [
+    "T",
+    1
+   ]
+  ],
+  "shambler_C": [
+   [
+    "SHAMBLER",
+    1
+   ],
+   [
+    "B",
+    3
+   ],
+   [
+    "T",
+    1
+   ]
+  ],
+  "shambler_E": [
+   [
+    "SHAMBLER",
+    1
+   ],
+   [
+    "B",
+    3
+   ],
+   [
+    "T",
+    1
+   ]
+  ],
+  "shambler_tentacle_A": [],
+  "shambler_tentacle_B": [],
+  "shambler_tentacle_C": [],
+  "shambler_tentacle_E": [],
+  "shuffler_D": [
+   [
+    "SHAMBLER",
+    1
+   ]
+  ],
+  "siren_A": [
+   [
+    "T",
+    2
+   ]
+  ],
+  "siren_B": [
+   [
+    "T",
+    2
+   ],
+   [
+    "BLUEPRINT",
+    1
+   ]
+  ],
+  "siren_C": [
+   [
+    "T",
+    2
+   ],
+   [
+    "BLUEPRINT",
+    1
+   ]
+  ],
+  "swine_piglet_A": [
+   [
+    "T",
+    2
+   ]
+  ],
+  "swine_piglet_B": [
+   [
+    "T",
+    2
+   ]
+  ],
+  "swine_piglet_C": [
+   [
+    "T",
+    2
+   ]
+  ],
+  "swine_prince_A": [
+   [
+    "A",
+    2
+   ]
+  ],
+  "swine_prince_B": [
+   [
+    "A",
+    2
+   ],
+   [
+    "BLUEPRINT",
+    1
+   ]
+  ],
+  "swine_prince_C": [
+   [
+    "A",
+    2
+   ],
+   [
+    "BLUEPRINT",
+    1
+   ]
+  ],
+  "templar_melee_D": [],
+  "templar_melee_mb_D": [],
+  "templar_ranged_D": [],
+  "templar_ranged_mb_D": [],
+  "totem_guard_D": []
+ },
+ "modes": {
+  "base": {
+   "path": "",
+   "limit": {
+    "caps": [
+     2,
+     2,
+     3,
+     4,
+     5,
+     99,
+     99
+    ],
+    "deaths": 0,
+    "levels": [
+     0,
+     2,
+     8,
+     14,
+     24,
+     36,
+     48
+    ],
+    "multiplier": [
+     1.0,
+     1.0,
+     1.0,
+     1.4,
+     1.4,
+     1.8,
+     1.8
+    ],
+    "no_rest": 0,
+    "region": [
+     0,
+     2,
+     6,
+     10,
+     16,
+     22,
+     32,
+     42
+    ],
+    "rest": 5,
+    "road": "road",
+    "weeks": 0,
+    "xp": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "keep": {
+    "gold": 1.0,
+    "trinket": 1.0,
+    "heirloom": 1.0,
+    "provision": 0.25,
+    "jewellery": 1.0,
+    "gem": 1.0,
+    "supply": 0.25,
+    "quest_item": 0.0,
+    "journal_page": 1.0
+   },
+   "entry": [
+    0,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70
+   ],
+   "bark": 2,
+   "overrides": {},
+   "effects": {
+    "Ancestor Perfect Stress": {
+     "before": 18,
+     "after": 20,
+     "line": 15,
+     "field": "stress"
+    },
+    "Ancestor Flawed Stress": {
+     "before": 8,
+     "after": 10,
+     "line": 16,
+     "field": "stress"
+    },
+    "Ancestor Small Stress": {
+     "before": 8,
+     "after": 10,
+     "line": 17,
+     "field": "stress"
+    },
+    "Ancestor Big Rider Stress": {
+     "before": 7,
+     "after": 9,
+     "line": 22,
+     "field": "stress"
+    },
+    "Ancestor Big Contemplate Stress": {
+     "before": 18,
+     "after": 20,
+     "line": 23,
+     "field": "stress"
+    },
+    "Egg Heal Hero": {
+     "before": 12,
+     "after": 6,
+     "line": 25,
+     "field": "heal"
+    },
+    "Egg Blight Hero": {
+     "before": 2,
+     "after": 4,
+     "line": 26,
+     "field": "dotPoison"
+    },
+    "Pod AOE Blight": {
+     "before": 2,
+     "after": 3,
+     "line": 27,
+     "field": "dotPoison"
+    },
+    "Ancestor Fuse Two": {
+     "before": 5,
+     "after": 6,
+     "line": 29,
+     "field": "dotBleed"
+    },
+    "Heart Bleed": {
+     "before": 5,
+     "after": 6,
+     "line": 36,
+     "field": "dotBleed"
+    },
+    "Heart Blight": {
+     "before": 5,
+     "after": 6,
+     "line": 37,
+     "field": "dotPoison"
+    }
+   },
+   "effectSource": "effects/mode.effects.darkest"
+  },
+  "radiant": {
+   "path": "",
+   "limit": {
+    "caps": [
+     4,
+     4,
+     4,
+     6,
+     99,
+     99,
+     99
+    ],
+    "deaths": 0,
+    "levels": [
+     0,
+     2,
+     7,
+     13,
+     21,
+     29,
+     40
+    ],
+    "multiplier": [
+     1.0,
+     1.0,
+     1.0,
+     1.375,
+     1.375,
+     1.75,
+     1.75
+    ],
+    "no_rest": 0,
+    "region": [
+     0,
+     2,
+     6,
+     10,
+     14,
+     18,
+     22,
+     28
+    ],
+    "rest": 10,
+    "road": "road",
+    "weeks": 0,
+    "xp": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "keep": {
+    "gold": 1.0,
+    "trinket": 1.0,
+    "heirloom": 1.0,
+    "provision": 0.5,
+    "jewellery": 1.0,
+    "gem": 1.0,
+    "supply": 0.5,
+    "quest_item": 0.0,
+    "journal_page": 1.0
+   },
+   "entry": [
+    0,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70
+   ],
+   "bark": 2,
+   "overrides": {},
+   "effects": {},
+   "effectSource": "modes/radiant/effects/mode.effects.darkest"
+  },
+  "new_game_plus": {
+   "path": "modes/new_game_plus/",
+   "limit": {
+    "caps": [
+     2,
+     2,
+     3,
+     4,
+     5,
+     99,
+     99
+    ],
+    "deaths": 12,
+    "levels": [
+     0,
+     2,
+     8,
+     14,
+     24,
+     36,
+     48
+    ],
+    "multiplier": [
+     1.0,
+     1.0,
+     1.0,
+     1.5,
+     1.5,
+     2.0,
+     2.0
+    ],
+    "no_rest": 0,
+    "region": [
+     0,
+     2,
+     6,
+     10,
+     16,
+     22,
+     32,
+     42
+    ],
+    "rest": 5,
+    "road": "new_game_plus",
+    "weeks": 86,
+    "xp": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "keep": {
+    "gold": 1.0,
+    "trinket": 1.0,
+    "heirloom": 1.0,
+    "provision": 0.25,
+    "jewellery": 1.0,
+    "gem": 1.0,
+    "supply": 0.25,
+    "quest_item": 0.0,
+    "journal_page": 1.0
+   },
+   "entry": [
+    0,
+    25,
+    35,
+    45,
+    55,
+    65,
+    75
+   ],
+   "bark": 4,
+   "overrides": {
+    "brigand_sapper_D": {
+     "maxHp": 200,
+     "dodge": 2500
+    }
+   },
+   "effects": {
+    "Ancestor Perfect Stress": {
+     "before": 18,
+     "after": 22,
+     "line": 15,
+     "field": "stress"
+    },
+    "Ancestor Flawed Stress": {
+     "before": 8,
+     "after": 12,
+     "line": 16,
+     "field": "stress"
+    },
+    "Ancestor Small Stress": {
+     "before": 8,
+     "after": 12,
+     "line": 17,
+     "field": "stress"
+    },
+    "Ancestor Big Rider Stress": {
+     "before": 7,
+     "after": 9,
+     "line": 22,
+     "field": "stress"
+    },
+    "Ancestor Big Contemplate Stress": {
+     "before": 18,
+     "after": 20,
+     "line": 23,
+     "field": "stress"
+    },
+    "Egg Heal Hero": {
+     "before": 12,
+     "after": 4,
+     "line": 25,
+     "field": "heal"
+    },
+    "Egg Blight Hero": {
+     "before": 2,
+     "after": 6,
+     "line": 26,
+     "field": "dotPoison"
+    },
+    "Pod AOE Blight": {
+     "before": 2,
+     "after": 3,
+     "line": 27,
+     "field": "dotPoison"
+    },
+    "Ancestor Fuse Two": {
+     "before": 5,
+     "after": 6,
+     "line": 29,
+     "field": "dotBleed"
+    },
+    "Ancestor Fuse All": {
+     "before": 3,
+     "after": 4,
+     "line": 30,
+     "field": "dotBleed"
+    },
+    "Heart Stress": {
+     "before": 22,
+     "after": 24,
+     "line": 32,
+     "field": "stress"
+    },
+    "Heart Stress Rider": {
+     "before": 10,
+     "after": 12,
+     "line": 33,
+     "field": "stress"
+    },
+    "Heart Bleed": {
+     "before": 5,
+     "after": 6,
+     "line": 36,
+     "field": "dotBleed"
+    },
+    "Heart Blight": {
+     "before": 5,
+     "after": 6,
+     "line": 37,
+     "field": "dotPoison"
+    }
+   },
+   "effectSource": "modes/new_game_plus/effects/mode.effects.darkest"
+  }
+ },
+ "decision": {
+  "priority": [
+   "won",
+   "deaths",
+   "weeks"
+  ],
+  "comparison": "inclusive",
+  "check": "calendar",
+  "deaths": "raid_history"
+ },
+ "extraScenes": {
+  "p70_2d029e671b8a4d9eb18c58d26787b58e": {
+   "id": "s64_2b16de74d1b14002fd82b2769b478fce",
+   "source": "dungeons/crypts/crypts.1.mash.darkest",
+   "line": 43,
+   "kind": "named",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_A"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_necromancer_1"
+  },
+  "p70_a06a95864a95aeeb4fec17053f50cc95": {
+   "id": "s64_2ddb3508e5f1d46459ce5027c17ff591",
+   "source": "dungeons/crypts/crypts.conditional.1.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.01"
+    ],
+    "types": [
+     "shambler_A"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_necromancer_1"
+  },
+  "p70_5f4bebb9c8f58ff4ebec4a8b20cc82aa": {
+   "id": "s64_6cac04fbcc439fd6ae751de5454474ff",
+   "source": "dungeons/crypts/crypts.conditional.1.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.03"
+    ],
+    "types": [
+     "collector_A"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_necromancer_1"
+  },
+  "p70_afb3e7bdcd27b754d6ecff3cc8b3461e": {
+   "id": "s64_2b16de74d1b14002fd82b2769b478fce",
+   "source": "dungeons/crypts/crypts.1.mash.darkest",
+   "line": 43,
+   "kind": "named",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_A"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_prophet_1"
+  },
+  "p70_6d4e2d53d8a682425e4ab49b4198c379": {
+   "id": "s64_2ddb3508e5f1d46459ce5027c17ff591",
+   "source": "dungeons/crypts/crypts.conditional.1.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.01"
+    ],
+    "types": [
+     "shambler_A"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_prophet_1"
+  },
+  "p70_0e5f7b88940c3070066a23a91b6466cc": {
+   "id": "s64_6cac04fbcc439fd6ae751de5454474ff",
+   "source": "dungeons/crypts/crypts.conditional.1.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.03"
+    ],
+    "types": [
+     "collector_A"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_prophet_1"
+  },
+  "p70_2527a9a01fb9341488bc507c83825051": {
+   "id": "s64_895e1014d780c0d30ca6ef4e115a99d0",
+   "source": "dungeons/crypts/crypts.3.mash.darkest",
+   "line": 67,
+   "kind": "named",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_B"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_necromancer_2"
+  },
+  "p70_35650490ca1f9f2269af523d5d62ae84": {
+   "id": "s64_519ad896a7b67062bd751a5c214fe551",
+   "source": "dungeons/crypts/crypts.conditional.3.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.08"
+    ],
+    "types": [
+     "shambler_B"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_necromancer_2"
+  },
+  "p70_9918a0ec16a635e29d99895b160c0ae6": {
+   "id": "s64_1b4884b51dc55d8a893e6d17e1916060",
+   "source": "dungeons/crypts/crypts.conditional.3.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.04"
+    ],
+    "types": [
+     "collector_B"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_necromancer_2"
+  },
+  "p70_6c332e2a7a878ca533e52cd4083e7aba": {
+   "id": "s64_895e1014d780c0d30ca6ef4e115a99d0",
+   "source": "dungeons/crypts/crypts.3.mash.darkest",
+   "line": 67,
+   "kind": "named",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_B"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_prophet_2"
+  },
+  "p70_cf5584e6ec4a63147ac2efc633378551": {
+   "id": "s64_519ad896a7b67062bd751a5c214fe551",
+   "source": "dungeons/crypts/crypts.conditional.3.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.08"
+    ],
+    "types": [
+     "shambler_B"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_prophet_2"
+  },
+  "p70_af1c47601ad7a85b336475420488a688": {
+   "id": "s64_1b4884b51dc55d8a893e6d17e1916060",
+   "source": "dungeons/crypts/crypts.conditional.3.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.04"
+    ],
+    "types": [
+     "collector_B"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_prophet_2"
+  },
+  "p70_36013cd9b4dac0b7f0864faf8f001337": {
+   "id": "s64_2da46c0afa9047fa4dbd3889c7435dea",
+   "source": "dungeons/crypts/crypts.5.mash.darkest",
+   "line": 81,
+   "kind": "named",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_C"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_necromancer_3"
+  },
+  "p70_33e87d3629fe33604a446bed1f788b62": {
+   "id": "s64_742584ebc769c59be6c95b8e5f0d1bd2",
+   "source": "dungeons/crypts/crypts.conditional.5.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.12"
+    ],
+    "types": [
+     "shambler_C"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_necromancer_3"
+  },
+  "p70_43c5d6fdb0a6f676faee4e02bd252a05": {
+   "id": "s64_a36b6081cd034e65f4eff924776d8900",
+   "source": "dungeons/crypts/crypts.conditional.5.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.05"
+    ],
+    "types": [
+     "collector_C"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_necromancer_3"
+  },
+  "p70_d3174cee957c5b3ee7b13f5e64fdcf2d": {
+   "id": "s64_2da46c0afa9047fa4dbd3889c7435dea",
+   "source": "dungeons/crypts/crypts.5.mash.darkest",
+   "line": 81,
+   "kind": "named",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_C"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_prophet_3"
+  },
+  "p70_8f0c232abae52dbf75ed1aba893c5cc9": {
+   "id": "s64_742584ebc769c59be6c95b8e5f0d1bd2",
+   "source": "dungeons/crypts/crypts.conditional.5.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.12"
+    ],
+    "types": [
+     "shambler_C"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_prophet_3"
+  },
+  "p70_5b5a70f5b54dd0b1f25e74e95a69bfa9": {
+   "id": "s64_a36b6081cd034e65f4eff924776d8900",
+   "source": "dungeons/crypts/crypts.conditional.5.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.05"
+    ],
+    "types": [
+     "collector_C"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_prophet_3"
+  },
+  "p70_d3c1b71c5f2849bb2e58bff0093d87e8": {
+   "id": "s64_cdc05d45aa609b66ed233b900623ff18",
+   "source": "dungeons/weald/weald.1.mash.darkest",
+   "line": 42,
+   "kind": "named",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_A"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_hag_1"
+  },
+  "p70_8a742e1fc441988d891e2c567b098c11": {
+   "id": "s64_4112b9f05005e255b34cf1a2ddffab04",
+   "source": "dungeons/weald/weald.conditional.1.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.01"
+    ],
+    "types": [
+     "shambler_A"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_hag_1"
+  },
+  "p70_49ab1f2a08e81c6140d63516050fa907": {
+   "id": "s64_601c7b4d7260ab902ff559aa335ef1d4",
+   "source": "dungeons/weald/weald.conditional.1.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.03"
+    ],
+    "types": [
+     "collector_A"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_hag_1"
+  },
+  "p70_d9316f4d8cd74e60511afb73671dd024": {
+   "id": "s64_cdc05d45aa609b66ed233b900623ff18",
+   "source": "dungeons/weald/weald.1.mash.darkest",
+   "line": 42,
+   "kind": "named",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_A"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_brigand_cannon_1"
+  },
+  "p70_f12cdc6469aefaf5c554cfa440921247": {
+   "id": "s64_4112b9f05005e255b34cf1a2ddffab04",
+   "source": "dungeons/weald/weald.conditional.1.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.01"
+    ],
+    "types": [
+     "shambler_A"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_brigand_cannon_1"
+  },
+  "p70_753b4a661b7c270b8a5ff896d11bb173": {
+   "id": "s64_601c7b4d7260ab902ff559aa335ef1d4",
+   "source": "dungeons/weald/weald.conditional.1.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.03"
+    ],
+    "types": [
+     "collector_A"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_brigand_cannon_1"
+  },
+  "p70_bd70c7da13afa23f9d61eb8b2e6e4219": {
+   "id": "s64_81660926600f131e13360264ed32a74f",
+   "source": "dungeons/weald/weald.3.mash.darkest",
+   "line": 65,
+   "kind": "named",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_B"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_hag_2"
+  },
+  "p70_ee1e629dad98ef658fc6fa4bfff2db4e": {
+   "id": "s64_e9f2827358e96b88c645ca0555cbb7bf",
+   "source": "dungeons/weald/weald.conditional.3.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.08"
+    ],
+    "types": [
+     "shambler_B"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_hag_2"
+  },
+  "p70_a551aeb1e7d52bf9a2c24e7f475409e9": {
+   "id": "s64_59c5f880c6e5ff149e426907ddd46dd9",
+   "source": "dungeons/weald/weald.conditional.3.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.04"
+    ],
+    "types": [
+     "collector_B"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_hag_2"
+  },
+  "p70_7c14f65e7272400d1634b875ba80542e": {
+   "id": "s64_81660926600f131e13360264ed32a74f",
+   "source": "dungeons/weald/weald.3.mash.darkest",
+   "line": 65,
+   "kind": "named",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_B"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_brigand_cannon_2"
+  },
+  "p70_1e39287bbf4168da089025272f1f75b1": {
+   "id": "s64_e9f2827358e96b88c645ca0555cbb7bf",
+   "source": "dungeons/weald/weald.conditional.3.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.08"
+    ],
+    "types": [
+     "shambler_B"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_brigand_cannon_2"
+  },
+  "p70_19427f950b0f05b95f5b5987647b00db": {
+   "id": "s64_59c5f880c6e5ff149e426907ddd46dd9",
+   "source": "dungeons/weald/weald.conditional.3.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.04"
+    ],
+    "types": [
+     "collector_B"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_brigand_cannon_2"
+  },
+  "p70_009c22b72d522b2ea0da9af7992472ba": {
+   "id": "s64_46e7bd61475f5d606f81e0af9a124276",
+   "source": "dungeons/weald/weald.5.mash.darkest",
+   "line": 71,
+   "kind": "named",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_C"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_hag_3"
+  },
+  "p70_913ad866260ac66627401a991443a21e": {
+   "id": "s64_0c04dbc1a4e5f805c179aeb5bf741cc6",
+   "source": "dungeons/weald/weald.conditional.5.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.12"
+    ],
+    "types": [
+     "shambler_C"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_hag_3"
+  },
+  "p70_e3be592abf5e0c80ba9d015a0f5f68da": {
+   "id": "s64_a9818fa9dff0dc22dac2d2eb313f8e58",
+   "source": "dungeons/weald/weald.conditional.5.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.05"
+    ],
+    "types": [
+     "collector_C"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_hag_3"
+  },
+  "p70_f87b2508bb18e05c44d53f8dd8745856": {
+   "id": "s64_46e7bd61475f5d606f81e0af9a124276",
+   "source": "dungeons/weald/weald.5.mash.darkest",
+   "line": 71,
+   "kind": "named",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_C"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_brigand_cannon_3"
+  },
+  "p70_69c2951ed74d895d4885c74de0eb3f62": {
+   "id": "s64_0c04dbc1a4e5f805c179aeb5bf741cc6",
+   "source": "dungeons/weald/weald.conditional.5.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.12"
+    ],
+    "types": [
+     "shambler_C"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_brigand_cannon_3"
+  },
+  "p70_02daf1fcfe7ae0d0fd3cd7df4c32e95a": {
+   "id": "s64_a9818fa9dff0dc22dac2d2eb313f8e58",
+   "source": "dungeons/weald/weald.conditional.5.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.05"
+    ],
+    "types": [
+     "collector_C"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_brigand_cannon_3"
+  },
+  "p70_65244ad4bfaed4e0f7465d75a23263b9": {
+   "id": "s64_b244d7e2dae2b6478792d86208e08d41",
+   "source": "dungeons/warrens/warrens.1.mash.darkest",
+   "line": 44,
+   "kind": "named",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_A"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_swine_prince_1"
+  },
+  "p70_8143a1b1ede5c36190b31c0b0528b6d4": {
+   "id": "s64_54f3814a097e11966deaebaffc293b91",
+   "source": "dungeons/warrens/warrens.conditional.1.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.01"
+    ],
+    "types": [
+     "shambler_A"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_swine_prince_1"
+  },
+  "p70_8e70f5d3d5948a6fac16b4c1269045c3": {
+   "id": "s64_a745335c93f62f3bed6b9d31621cb581",
+   "source": "dungeons/warrens/warrens.conditional.1.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.03"
+    ],
+    "types": [
+     "collector_A"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_swine_prince_1"
+  },
+  "p70_1e2ae78036f32ebe584e8ebadce0048f": {
+   "id": "s64_b244d7e2dae2b6478792d86208e08d41",
+   "source": "dungeons/warrens/warrens.1.mash.darkest",
+   "line": 44,
+   "kind": "named",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_A"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_formless_flesh_1"
+  },
+  "p70_6c4f1484d3a923461f32f2bf2ce92d33": {
+   "id": "s64_54f3814a097e11966deaebaffc293b91",
+   "source": "dungeons/warrens/warrens.conditional.1.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.01"
+    ],
+    "types": [
+     "shambler_A"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_formless_flesh_1"
+  },
+  "p70_af145682a10d2d39ab9fbdaeb2df81ae": {
+   "id": "s64_a745335c93f62f3bed6b9d31621cb581",
+   "source": "dungeons/warrens/warrens.conditional.1.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.03"
+    ],
+    "types": [
+     "collector_A"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_formless_flesh_1"
+  },
+  "p70_64afd3f74999a899080028d35ac79abf": {
+   "id": "s64_37aee2aea7888f784c036e0825b9637b",
+   "source": "dungeons/warrens/warrens.3.mash.darkest",
+   "line": 63,
+   "kind": "named",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_B"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_swine_prince_2"
+  },
+  "p70_3cc20f38c1738e7e7d5fd587bdaf63f7": {
+   "id": "s64_426684b7e4886ae4b37ddaa43501c8bb",
+   "source": "dungeons/warrens/warrens.conditional.3.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.08"
+    ],
+    "types": [
+     "shambler_B"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_swine_prince_2"
+  },
+  "p70_82e252d4b599306c7810b3159d086bbc": {
+   "id": "s64_d19dc03e6ecef4139a8c076478b5fbae",
+   "source": "dungeons/warrens/warrens.conditional.3.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.04"
+    ],
+    "types": [
+     "collector_B"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_swine_prince_2"
+  },
+  "p70_528fee9d77c2e5eb7bbe43ad43f72211": {
+   "id": "s64_37aee2aea7888f784c036e0825b9637b",
+   "source": "dungeons/warrens/warrens.3.mash.darkest",
+   "line": 63,
+   "kind": "named",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_B"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_formless_flesh_2"
+  },
+  "p70_3d45c70447598a0e6125bf69e4415c01": {
+   "id": "s64_426684b7e4886ae4b37ddaa43501c8bb",
+   "source": "dungeons/warrens/warrens.conditional.3.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.08"
+    ],
+    "types": [
+     "shambler_B"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_formless_flesh_2"
+  },
+  "p70_223b5a3e42047cfb1bcf6415d951035b": {
+   "id": "s64_d19dc03e6ecef4139a8c076478b5fbae",
+   "source": "dungeons/warrens/warrens.conditional.3.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.04"
+    ],
+    "types": [
+     "collector_B"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_formless_flesh_2"
+  },
+  "p70_60f97c74c4491f43ab61977fbfa665ca": {
+   "id": "s64_7827524ce28b95c6fe5afbc339daac9a",
+   "source": "dungeons/warrens/warrens.5.mash.darkest",
+   "line": 74,
+   "kind": "named",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_C"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_swine_prince_3"
+  },
+  "p70_b7a6ac3195bffdf43792478cc523ce4c": {
+   "id": "s64_a60f4a8ba3eb1a2f6da93d10cdb01e08",
+   "source": "dungeons/warrens/warrens.conditional.5.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.12"
+    ],
+    "types": [
+     "shambler_C"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_swine_prince_3"
+  },
+  "p70_8a1edae823844596ea764cc2cd9558ed": {
+   "id": "s64_2f7b94be8c7ed2341f6b2f30358ad9a5",
+   "source": "dungeons/warrens/warrens.conditional.5.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.05"
+    ],
+    "types": [
+     "collector_C"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_swine_prince_3"
+  },
+  "p70_2c6f283ef55ea59f529f8ab763e8b5b0": {
+   "id": "s64_7827524ce28b95c6fe5afbc339daac9a",
+   "source": "dungeons/warrens/warrens.5.mash.darkest",
+   "line": 74,
+   "kind": "named",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_C"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_formless_flesh_3"
+  },
+  "p70_d3d87e819be01b13ff7a80ee53817b2b": {
+   "id": "s64_a60f4a8ba3eb1a2f6da93d10cdb01e08",
+   "source": "dungeons/warrens/warrens.conditional.5.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.12"
+    ],
+    "types": [
+     "shambler_C"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_formless_flesh_3"
+  },
+  "p70_6ff56fc4e89aa6d4621735414e2a1add": {
+   "id": "s64_2f7b94be8c7ed2341f6b2f30358ad9a5",
+   "source": "dungeons/warrens/warrens.conditional.5.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.05"
+    ],
+    "types": [
+     "collector_C"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_formless_flesh_3"
+  },
+  "p70_e987a820ccceba2d7911bea7e1d950d1": {
+   "id": "s64_c2a486e5a0c3e79afa0a665f73865f7c",
+   "source": "dungeons/cove/cove.1.mash.darkest",
+   "line": 44,
+   "kind": "named",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_A"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_siren_1"
+  },
+  "p70_82d11df4a879f7d6a699146edcb7134a": {
+   "id": "s64_338ae85987159dd1bc176402f5266e97",
+   "source": "dungeons/cove/cove.conditional.1.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.01"
+    ],
+    "types": [
+     "shambler_A"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_siren_1"
+  },
+  "p70_a73ec2d0b3feb06a1a534d4fca26b253": {
+   "id": "s64_e01ed76d4f97c913a932d98ff6f24df7",
+   "source": "dungeons/cove/cove.conditional.1.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.03"
+    ],
+    "types": [
+     "collector_A"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_siren_1"
+  },
+  "p70_a6bb68bc12aa67979cdc7efadb9fee9b": {
+   "id": "s64_c2a486e5a0c3e79afa0a665f73865f7c",
+   "source": "dungeons/cove/cove.1.mash.darkest",
+   "line": 44,
+   "kind": "named",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_A"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_drowned_crew_1"
+  },
+  "p70_28b1f72466e9dcb3930ce61c4fb90f6d": {
+   "id": "s64_338ae85987159dd1bc176402f5266e97",
+   "source": "dungeons/cove/cove.conditional.1.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.01"
+    ],
+    "types": [
+     "shambler_A"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_drowned_crew_1"
+  },
+  "p70_9e41009cefba8370e4ad29f923aa767b": {
+   "id": "s64_e01ed76d4f97c913a932d98ff6f24df7",
+   "source": "dungeons/cove/cove.conditional.1.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_A"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.03"
+    ],
+    "types": [
+     "collector_A"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_drowned_crew_1"
+  },
+  "p70_5c7f8e5117c68b89c0503172f6651e4f": {
+   "id": "s64_19186bcf3bf7d3d402f4b510c0c3b50e",
+   "source": "dungeons/cove/cove.3.mash.darkest",
+   "line": 56,
+   "kind": "named",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_B"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_siren_2"
+  },
+  "p70_9951f18b5e25bb50aa176925892767b4": {
+   "id": "s64_375361c441bdb16e5ae5665746f56eaa",
+   "source": "dungeons/cove/cove.conditional.3.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.08"
+    ],
+    "types": [
+     "shambler_B"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_siren_2"
+  },
+  "p70_c2d606f674f1a6c7260bb7ae4cac5fdb": {
+   "id": "s64_6d429d15ccdfa42826bcce725f62ebf4",
+   "source": "dungeons/cove/cove.conditional.3.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.04"
+    ],
+    "types": [
+     "collector_B"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_siren_2"
+  },
+  "p70_0d4a1632060362b66e7a05aeb3569a8f": {
+   "id": "s64_19186bcf3bf7d3d402f4b510c0c3b50e",
+   "source": "dungeons/cove/cove.3.mash.darkest",
+   "line": 56,
+   "kind": "named",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_B"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_drowned_crew_2"
+  },
+  "p70_961a93f2869662f703d48ebeab1c48c4": {
+   "id": "s64_375361c441bdb16e5ae5665746f56eaa",
+   "source": "dungeons/cove/cove.conditional.3.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.08"
+    ],
+    "types": [
+     "shambler_B"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_drowned_crew_2"
+  },
+  "p70_12aaa0a71924416c11e30554b5497ac4": {
+   "id": "s64_6d429d15ccdfa42826bcce725f62ebf4",
+   "source": "dungeons/cove/cove.conditional.3.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_B"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.04"
+    ],
+    "types": [
+     "collector_B"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_drowned_crew_2"
+  },
+  "p70_6a4b832afb23b96513408fb83bd6c3bd": {
+   "id": "s64_7da6ca408383b0fe98d1fe62e0d61187",
+   "source": "dungeons/cove/cove.5.mash.darkest",
+   "line": 70,
+   "kind": "named",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_C"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_siren_3"
+  },
+  "p70_9866f3f37a3721d7e0b8bf0460dc3733": {
+   "id": "s64_2c1fd2a352b755d98e13afc0ccb9d041",
+   "source": "dungeons/cove/cove.conditional.5.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.12"
+    ],
+    "types": [
+     "shambler_C"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_siren_3"
+  },
+  "p70_d8b89fc9ceeee38debe1bfe74a717a9a": {
+   "id": "s64_eb8804d5a23c8a675dc0bd07165c5bb6",
+   "source": "dungeons/cove/cove.conditional.5.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.05"
+    ],
+    "types": [
+     "collector_C"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_siren_3"
+  },
+  "p70_41739c177bae453642c32038a692145c": {
+   "id": "s64_7da6ca408383b0fe98d1fe62e0d61187",
+   "source": "dungeons/cove/cove.5.mash.darkest",
+   "line": 70,
+   "kind": "named",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "summon_mash_shambler",
+   "condition": {
+    "name": [
+     "summon_mash_shambler"
+    ],
+    "chance": [
+     "1"
+    ],
+    "types": [
+     "shambler_C"
+    ]
+   },
+   "weight": 1,
+   "quest": "plot_kill_drowned_crew_3"
+  },
+  "p70_7bd0ebb67a2bea0b16386f93ce693d04": {
+   "id": "s64_2c1fd2a352b755d98e13afc0ccb9d041",
+   "source": "dungeons/cove/cove.conditional.5.mash.darkest",
+   "line": 1,
+   "kind": "hall",
+   "names": [
+    "shambler_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.12"
+    ],
+    "types": [
+     "shambler_C"
+    ],
+    "darkness_range": [
+     "0",
+     "0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_drowned_crew_3"
+  },
+  "p70_7f132c6a04b31585bf276a1d90d3165d": {
+   "id": "s64_eb8804d5a23c8a675dc0bd07165c5bb6",
+   "source": "dungeons/cove/cove.conditional.5.mash.darkest",
+   "line": 2,
+   "kind": "hall",
+   "names": [
+    "collector_C"
+   ],
+   "label": "",
+   "condition": {
+    "chance": [
+     "0.05"
+    ],
+    "types": [
+     "collector_C"
+    ],
+    "inventory_valid_item_percent_range": [
+     "0.79",
+     "1.0"
+    ],
+    "limit": [
+     "1"
+    ],
+    "can_be_ambush": [
+     "false"
+    ]
+   },
+   "weight": 0,
+   "quest": "plot_kill_drowned_crew_3"
+  }
+ },
+ "conditional": {
+  "plot_kill_necromancer_1": {
+   "s64_2b16de74d1b14002fd82b2769b478fce": "p70_2d029e671b8a4d9eb18c58d26787b58e",
+   "s64_2ddb3508e5f1d46459ce5027c17ff591": "p70_a06a95864a95aeeb4fec17053f50cc95",
+   "s64_6cac04fbcc439fd6ae751de5454474ff": "p70_5f4bebb9c8f58ff4ebec4a8b20cc82aa"
+  },
+  "plot_kill_prophet_1": {
+   "s64_2b16de74d1b14002fd82b2769b478fce": "p70_afb3e7bdcd27b754d6ecff3cc8b3461e",
+   "s64_2ddb3508e5f1d46459ce5027c17ff591": "p70_6d4e2d53d8a682425e4ab49b4198c379",
+   "s64_6cac04fbcc439fd6ae751de5454474ff": "p70_0e5f7b88940c3070066a23a91b6466cc"
+  },
+  "plot_kill_necromancer_2": {
+   "s64_895e1014d780c0d30ca6ef4e115a99d0": "p70_2527a9a01fb9341488bc507c83825051",
+   "s64_519ad896a7b67062bd751a5c214fe551": "p70_35650490ca1f9f2269af523d5d62ae84",
+   "s64_1b4884b51dc55d8a893e6d17e1916060": "p70_9918a0ec16a635e29d99895b160c0ae6"
+  },
+  "plot_kill_prophet_2": {
+   "s64_895e1014d780c0d30ca6ef4e115a99d0": "p70_6c332e2a7a878ca533e52cd4083e7aba",
+   "s64_519ad896a7b67062bd751a5c214fe551": "p70_cf5584e6ec4a63147ac2efc633378551",
+   "s64_1b4884b51dc55d8a893e6d17e1916060": "p70_af1c47601ad7a85b336475420488a688"
+  },
+  "plot_kill_necromancer_3": {
+   "s64_2da46c0afa9047fa4dbd3889c7435dea": "p70_36013cd9b4dac0b7f0864faf8f001337",
+   "s64_742584ebc769c59be6c95b8e5f0d1bd2": "p70_33e87d3629fe33604a446bed1f788b62",
+   "s64_a36b6081cd034e65f4eff924776d8900": "p70_43c5d6fdb0a6f676faee4e02bd252a05"
+  },
+  "plot_kill_prophet_3": {
+   "s64_2da46c0afa9047fa4dbd3889c7435dea": "p70_d3174cee957c5b3ee7b13f5e64fdcf2d",
+   "s64_742584ebc769c59be6c95b8e5f0d1bd2": "p70_8f0c232abae52dbf75ed1aba893c5cc9",
+   "s64_a36b6081cd034e65f4eff924776d8900": "p70_5b5a70f5b54dd0b1f25e74e95a69bfa9"
+  },
+  "plot_kill_hag_1": {
+   "s64_cdc05d45aa609b66ed233b900623ff18": "p70_d3c1b71c5f2849bb2e58bff0093d87e8",
+   "s64_4112b9f05005e255b34cf1a2ddffab04": "p70_8a742e1fc441988d891e2c567b098c11",
+   "s64_601c7b4d7260ab902ff559aa335ef1d4": "p70_49ab1f2a08e81c6140d63516050fa907"
+  },
+  "plot_kill_brigand_cannon_1": {
+   "s64_cdc05d45aa609b66ed233b900623ff18": "p70_d9316f4d8cd74e60511afb73671dd024",
+   "s64_4112b9f05005e255b34cf1a2ddffab04": "p70_f12cdc6469aefaf5c554cfa440921247",
+   "s64_601c7b4d7260ab902ff559aa335ef1d4": "p70_753b4a661b7c270b8a5ff896d11bb173"
+  },
+  "plot_kill_hag_2": {
+   "s64_81660926600f131e13360264ed32a74f": "p70_bd70c7da13afa23f9d61eb8b2e6e4219",
+   "s64_e9f2827358e96b88c645ca0555cbb7bf": "p70_ee1e629dad98ef658fc6fa4bfff2db4e",
+   "s64_59c5f880c6e5ff149e426907ddd46dd9": "p70_a551aeb1e7d52bf9a2c24e7f475409e9"
+  },
+  "plot_kill_brigand_cannon_2": {
+   "s64_81660926600f131e13360264ed32a74f": "p70_7c14f65e7272400d1634b875ba80542e",
+   "s64_e9f2827358e96b88c645ca0555cbb7bf": "p70_1e39287bbf4168da089025272f1f75b1",
+   "s64_59c5f880c6e5ff149e426907ddd46dd9": "p70_19427f950b0f05b95f5b5987647b00db"
+  },
+  "plot_kill_hag_3": {
+   "s64_46e7bd61475f5d606f81e0af9a124276": "p70_009c22b72d522b2ea0da9af7992472ba",
+   "s64_0c04dbc1a4e5f805c179aeb5bf741cc6": "p70_913ad866260ac66627401a991443a21e",
+   "s64_a9818fa9dff0dc22dac2d2eb313f8e58": "p70_e3be592abf5e0c80ba9d015a0f5f68da"
+  },
+  "plot_kill_brigand_cannon_3": {
+   "s64_46e7bd61475f5d606f81e0af9a124276": "p70_f87b2508bb18e05c44d53f8dd8745856",
+   "s64_0c04dbc1a4e5f805c179aeb5bf741cc6": "p70_69c2951ed74d895d4885c74de0eb3f62",
+   "s64_a9818fa9dff0dc22dac2d2eb313f8e58": "p70_02daf1fcfe7ae0d0fd3cd7df4c32e95a"
+  },
+  "plot_kill_swine_prince_1": {
+   "s64_b244d7e2dae2b6478792d86208e08d41": "p70_65244ad4bfaed4e0f7465d75a23263b9",
+   "s64_54f3814a097e11966deaebaffc293b91": "p70_8143a1b1ede5c36190b31c0b0528b6d4",
+   "s64_a745335c93f62f3bed6b9d31621cb581": "p70_8e70f5d3d5948a6fac16b4c1269045c3"
+  },
+  "plot_kill_formless_flesh_1": {
+   "s64_b244d7e2dae2b6478792d86208e08d41": "p70_1e2ae78036f32ebe584e8ebadce0048f",
+   "s64_54f3814a097e11966deaebaffc293b91": "p70_6c4f1484d3a923461f32f2bf2ce92d33",
+   "s64_a745335c93f62f3bed6b9d31621cb581": "p70_af145682a10d2d39ab9fbdaeb2df81ae"
+  },
+  "plot_kill_swine_prince_2": {
+   "s64_37aee2aea7888f784c036e0825b9637b": "p70_64afd3f74999a899080028d35ac79abf",
+   "s64_426684b7e4886ae4b37ddaa43501c8bb": "p70_3cc20f38c1738e7e7d5fd587bdaf63f7",
+   "s64_d19dc03e6ecef4139a8c076478b5fbae": "p70_82e252d4b599306c7810b3159d086bbc"
+  },
+  "plot_kill_formless_flesh_2": {
+   "s64_37aee2aea7888f784c036e0825b9637b": "p70_528fee9d77c2e5eb7bbe43ad43f72211",
+   "s64_426684b7e4886ae4b37ddaa43501c8bb": "p70_3d45c70447598a0e6125bf69e4415c01",
+   "s64_d19dc03e6ecef4139a8c076478b5fbae": "p70_223b5a3e42047cfb1bcf6415d951035b"
+  },
+  "plot_kill_swine_prince_3": {
+   "s64_7827524ce28b95c6fe5afbc339daac9a": "p70_60f97c74c4491f43ab61977fbfa665ca",
+   "s64_a60f4a8ba3eb1a2f6da93d10cdb01e08": "p70_b7a6ac3195bffdf43792478cc523ce4c",
+   "s64_2f7b94be8c7ed2341f6b2f30358ad9a5": "p70_8a1edae823844596ea764cc2cd9558ed"
+  },
+  "plot_kill_formless_flesh_3": {
+   "s64_7827524ce28b95c6fe5afbc339daac9a": "p70_2c6f283ef55ea59f529f8ab763e8b5b0",
+   "s64_a60f4a8ba3eb1a2f6da93d10cdb01e08": "p70_d3d87e819be01b13ff7a80ee53817b2b",
+   "s64_2f7b94be8c7ed2341f6b2f30358ad9a5": "p70_6ff56fc4e89aa6d4621735414e2a1add"
+  },
+  "plot_kill_siren_1": {
+   "s64_c2a486e5a0c3e79afa0a665f73865f7c": "p70_e987a820ccceba2d7911bea7e1d950d1",
+   "s64_338ae85987159dd1bc176402f5266e97": "p70_82d11df4a879f7d6a699146edcb7134a",
+   "s64_e01ed76d4f97c913a932d98ff6f24df7": "p70_a73ec2d0b3feb06a1a534d4fca26b253"
+  },
+  "plot_kill_drowned_crew_1": {
+   "s64_c2a486e5a0c3e79afa0a665f73865f7c": "p70_a6bb68bc12aa67979cdc7efadb9fee9b",
+   "s64_338ae85987159dd1bc176402f5266e97": "p70_28b1f72466e9dcb3930ce61c4fb90f6d",
+   "s64_e01ed76d4f97c913a932d98ff6f24df7": "p70_9e41009cefba8370e4ad29f923aa767b"
+  },
+  "plot_kill_siren_2": {
+   "s64_19186bcf3bf7d3d402f4b510c0c3b50e": "p70_5c7f8e5117c68b89c0503172f6651e4f",
+   "s64_375361c441bdb16e5ae5665746f56eaa": "p70_9951f18b5e25bb50aa176925892767b4",
+   "s64_6d429d15ccdfa42826bcce725f62ebf4": "p70_c2d606f674f1a6c7260bb7ae4cac5fdb"
+  },
+  "plot_kill_drowned_crew_2": {
+   "s64_19186bcf3bf7d3d402f4b510c0c3b50e": "p70_0d4a1632060362b66e7a05aeb3569a8f",
+   "s64_375361c441bdb16e5ae5665746f56eaa": "p70_961a93f2869662f703d48ebeab1c48c4",
+   "s64_6d429d15ccdfa42826bcce725f62ebf4": "p70_12aaa0a71924416c11e30554b5497ac4"
+  },
+  "plot_kill_siren_3": {
+   "s64_7da6ca408383b0fe98d1fe62e0d61187": "p70_6a4b832afb23b96513408fb83bd6c3bd",
+   "s64_2c1fd2a352b755d98e13afc0ccb9d041": "p70_9866f3f37a3721d7e0b8bf0460dc3733",
+   "s64_eb8804d5a23c8a675dc0bd07165c5bb6": "p70_d8b89fc9ceeee38debe1bfe74a717a9a"
+  },
+  "plot_kill_drowned_crew_3": {
+   "s64_7da6ca408383b0fe98d1fe62e0d61187": "p70_41739c177bae453642c32038a692145c",
+   "s64_2c1fd2a352b755d98e13afc0ccb9d041": "p70_7bd0ebb67a2bea0b16386f93ce693d04",
+   "s64_eb8804d5a23c8a675dc0bd07165c5bb6": "p70_7f132c6a04b31585bf276a1d90d3165d"
+  }
+ },
+ "stallRows": [
+  [
+   "dungeons/town/town.6.mash.darkest",
+   24,
+   1,
+   [
+    "brigand_raider_D",
+    "brigand_hunter_D"
+   ]
+  ],
+  [
+   "dungeons/town/town.6.mash.darkest",
+   25,
+   1,
+   [
+    "brigand_raider_D",
+    "brigand_raider_D"
+   ]
+  ],
+  [
+   "dungeons/town/town.6.mash.darkest",
+   26,
+   1,
+   [
+    "brigand_raider_D",
+    "rabid_dog_C"
+   ]
+  ],
+  [
+   "dungeons/town/town.6.mash.darkest",
+   27,
+   1,
+   [
+    "brigand_blood_C"
+   ]
+  ]
+ ],
+ "stallDefault": true,
+ "spawnLoot": {
+  "Ancestor Summon Perfect": false,
+  "Ancestor Summon Mixed": false,
+  "Ancestor Summon Flawed": false,
+  "Summon Fuseman 1": true,
+  "Summon Brigand 1": false,
+  "Summon Fuseman 3": true,
+  "Summon Brigand 3": false,
+  "Summon Fuseman 5": true,
+  "Summon Brigand 5": false,
+  "Sapper Summon Barrel": false,
+  "Sapper Summon Brigand Guaranteed": false,
+  "Sapper Summon Brigand Low Chance": false,
+  "Sapper Summon Brigand High Chance": false,
+  "Summon Battle Head A": true,
+  "Summon Heads A2": true,
+  "Summon Heads A3": true,
+  "Summon Battle Head B": true,
+  "Summon Heads B2": true,
+  "Summon Heads B3": true,
+  "Summon Battle Head C": true,
+  "Summon Heads C2": true,
+  "Summon Heads C3": true,
+  "Summon Whitecell": true,
+  "Summon Anchor 1": true,
+  "Summon Anchor 2": true,
+  "Summon Anchor 3": true,
+  "NecroSummon 1": false,
+  "NecroSummon 2": false,
+  "NecroSummon 3": false,
+  "SummonTentacle A": true,
+  "SummonTentacle B": true,
+  "SummonTentacle C": true,
+  "SummonTentacle E": true,
+  "Summon Shrouded": false,
+  "Summon Aquatic 1": false,
+  "Summon Aquatic 2": false,
+  "Summon Aquatic 3": false
+ },
+ "changeWaves": {
+  "ancestor_small_D": [
+   "Ancestor Summon Nebula",
+   "ancestor_nebula_D",
+   3,
+   1
+  ]
+ },
+ "board": {
+  "quota_basis": "visit",
+  "one_per_zone": true,
+  "starter_slot": true
+ }
+}

@@ -1,0 +1,4815 @@
+{
+ "catalog": {
+  "tough": {
+   "definition": "base/quirks/tough",
+   "id": "tough",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "fragile"
+   ],
+   "buffs": [
+    "MAXHP10"
+   ],
+   "combat": "quirk/base/tough",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    0,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "fragile": {
+   "definition": "base/quirks/fragile",
+   "id": "fragile",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "tough"
+   ],
+   "buffs": [
+    "MAXHP-10"
+   ],
+   "combat": "quirk/base/fragile",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    1,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "hard_skinned": {
+   "definition": "base/quirks/hard_skinned",
+   "id": "hard_skinned",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "soft"
+   ],
+   "buffs": [
+    "PROT10"
+   ],
+   "combat": "quirk/base/hard_skinned",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    2,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "soft": {
+   "definition": "base/quirks/soft",
+   "id": "soft",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "hard_skinned"
+   ],
+   "buffs": [
+    "MAXHP-5"
+   ],
+   "combat": "quirk/base/soft",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    3,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "quick_reflexes": {
+   "definition": "base/quirks/quick_reflexes",
+   "id": "quick_reflexes",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "slow_reflexes"
+   ],
+   "buffs": [
+    "SPD2"
+   ],
+   "combat": "quirk/base/quick_reflexes",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    4,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "slow_reflexes": {
+   "definition": "base/quirks/slow_reflexes",
+   "id": "slow_reflexes",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "quick_reflexes"
+   ],
+   "buffs": [
+    "SPD-1"
+   ],
+   "combat": "quirk/base/slow_reflexes",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    5,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "quickdraw": {
+   "definition": "base/quirks/quickdraw",
+   "id": "quickdraw",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "slowdraw"
+   ],
+   "buffs": [
+    "SPDFIRSTROUND4"
+   ],
+   "combat": "quirk/base/quickdraw",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    6,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "slowdraw": {
+   "definition": "base/quirks/slowdraw",
+   "id": "slowdraw",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "quickdraw"
+   ],
+   "buffs": [
+    "SPDFIRSTROUND-4"
+   ],
+   "combat": "quirk/base/slowdraw",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    7,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "natural_swing": {
+   "definition": "base/quirks/natural_swing",
+   "id": "natural_swing",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "the_yips"
+   ],
+   "buffs": [
+    "ACC5"
+   ],
+   "combat": "quirk/base/natural_swing",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    8,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "the_yips": {
+   "definition": "base/quirks/the_yips",
+   "id": "the_yips",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "natural_swing"
+   ],
+   "buffs": [
+    "ACC-5"
+   ],
+   "combat": "quirk/base/the_yips",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    9,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "natural_eye": {
+   "definition": "base/quirks/natural_eye",
+   "id": "natural_eye",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "lazy_eye"
+   ],
+   "buffs": [
+    "ACCRANGED5"
+   ],
+   "combat": "quirk/base/natural_eye",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    10,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "lazy_eye": {
+   "definition": "base/quirks/lazy_eye",
+   "id": "lazy_eye",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "natural_eye"
+   ],
+   "buffs": [
+    "ACCRANGED-5"
+   ],
+   "combat": "quirk/base/lazy_eye",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    11,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "evasive": {
+   "definition": "base/quirks/evasive",
+   "id": "evasive",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "clumsy"
+   ],
+   "buffs": [
+    "DEF5"
+   ],
+   "combat": "quirk/base/evasive",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    12,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "clumsy": {
+   "definition": "base/quirks/clumsy",
+   "id": "clumsy",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "evasive"
+   ],
+   "buffs": [
+    "DEF-5"
+   ],
+   "combat": "quirk/base/clumsy",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    13,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "slugger": {
+   "definition": "base/quirks/slugger",
+   "id": "slugger",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "torn_rotator_cuff"
+   ],
+   "buffs": [
+    "DMGLMELEE10",
+    "DMGHMELEE10"
+   ],
+   "combat": "quirk/base/slugger",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    14,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "torn_rotator_cuff": {
+   "definition": "base/quirks/torn_rotator_cuff",
+   "id": "torn_rotator_cuff",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "slugger"
+   ],
+   "buffs": [
+    "DMGLMELEE-05",
+    "DMGHMELEE-05"
+   ],
+   "combat": "quirk/base/torn_rotator_cuff",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    15,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "unerring": {
+   "definition": "base/quirks/unerring",
+   "id": "unerring",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "scattering"
+   ],
+   "buffs": [
+    "DMGLRANGED10",
+    "DMGHRANGED10"
+   ],
+   "combat": "quirk/base/unerring",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    16,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "scattering": {
+   "definition": "base/quirks/scattering",
+   "id": "scattering",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "unerring"
+   ],
+   "buffs": [
+    "DMGLRANGED-05",
+    "DMGHRANGED-05"
+   ],
+   "combat": "quirk/base/scattering",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    17,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "accurate": {
+   "definition": "base/quirks/accurate",
+   "id": "accurate",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "inaccurate"
+   ],
+   "buffs": [
+    "CRIT2"
+   ],
+   "combat": "quirk/base/accurate",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    18,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "inaccurate": {
+   "definition": "base/quirks/inaccurate",
+   "id": "inaccurate",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "accurate"
+   ],
+   "buffs": [
+    "CRIT-2"
+   ],
+   "combat": "quirk/base/inaccurate",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    19,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "precision_striker": {
+   "definition": "base/quirks/precision_striker",
+   "id": "precision_striker",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "weak_grip"
+   ],
+   "buffs": [
+    "CRITMELEE5"
+   ],
+   "combat": "quirk/base/precision_striker",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    20,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "weak_grip": {
+   "definition": "base/quirks/weak_grip",
+   "id": "weak_grip",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "precision_striker"
+   ],
+   "buffs": [
+    "CRITMELEE-5"
+   ],
+   "combat": "quirk/base/weak_grip",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    21,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "eagle_eye": {
+   "definition": "base/quirks/eagle_eye",
+   "id": "eagle_eye",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "flawed_release"
+   ],
+   "buffs": [
+    "CRITRANGED5"
+   ],
+   "combat": "quirk/base/eagle_eye",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    22,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "flawed_release": {
+   "definition": "base/quirks/flawed_release",
+   "id": "flawed_release",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "eagle_eye"
+   ],
+   "buffs": [
+    "CRITRANGED-5"
+   ],
+   "combat": "quirk/base/flawed_release",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    23,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "nervous": {
+   "definition": "base/quirks/nervous",
+   "id": "nervous",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "steady"
+   ],
+   "buffs": [
+    "STRESSDMG10"
+   ],
+   "combat": "quirk/base/nervous",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    24,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "steady": {
+   "definition": "base/quirks/steady",
+   "id": "steady",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "nervous"
+   ],
+   "buffs": [
+    "STRESSDMG-10"
+   ],
+   "combat": "quirk/base/steady",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    25,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "resilient": {
+   "definition": "base/quirks/resilient",
+   "id": "resilient",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "ruminator"
+   ],
+   "buffs": [
+    "STRESSRECOVERY10"
+   ],
+   "combat": "quirk/base/resilient",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    26,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "ruminator": {
+   "definition": "base/quirks/ruminator",
+   "id": "ruminator",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "resilient"
+   ],
+   "buffs": [
+    "STRESSRECOVERY-10"
+   ],
+   "combat": "quirk/base/ruminator",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    27,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "thin_blooded": {
+   "definition": "base/quirks/thin_blooded",
+   "id": "thin_blooded",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "thick_blooded"
+   ],
+   "buffs": [
+    "BLIGHTRESIST-10"
+   ],
+   "combat": "quirk/base/thin_blooded",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    28,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "thick_blooded": {
+   "definition": "base/quirks/thick_blooded",
+   "id": "thick_blooded",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "thin_blooded"
+   ],
+   "buffs": [
+    "BLIGHTRESIST10"
+   ],
+   "combat": "quirk/base/thick_blooded",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    29,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "sickly": {
+   "definition": "base/quirks/sickly",
+   "id": "sickly",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "robust"
+   ],
+   "buffs": [
+    "DISEASERESIST-10"
+   ],
+   "combat": "quirk/base/sickly",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    30,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "robust": {
+   "definition": "base/quirks/robust",
+   "id": "robust",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "sickly"
+   ],
+   "buffs": [
+    "DISEASERESIST15"
+   ],
+   "combat": "quirk/base/robust",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    31,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "anemic": {
+   "definition": "base/quirks/anemic",
+   "id": "anemic",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "clotter"
+   ],
+   "buffs": [
+    "BLEEDRESIST-10"
+   ],
+   "combat": "quirk/base/anemic",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    32,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "clotter": {
+   "definition": "base/quirks/clotter",
+   "id": "clotter",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "anemic"
+   ],
+   "buffs": [
+    "BLEEDRESIST15"
+   ],
+   "combat": "quirk/base/clotter",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    33,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "fated": {
+   "definition": "base/quirks/fated",
+   "id": "fated",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": null,
+   "source": [
+    "shared/quirk/quirk_library.json",
+    34,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "hard_noggin": {
+   "definition": "base/quirks/hard_noggin",
+   "id": "hard_noggin",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "shocker"
+   ],
+   "buffs": [
+    "STUNRESIST15"
+   ],
+   "combat": "quirk/base/hard_noggin",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    35,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "shocker": {
+   "definition": "base/quirks/shocker",
+   "id": "shocker",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "hard_noggin"
+   ],
+   "buffs": [
+    "STUNRESIST-10"
+   ],
+   "combat": "quirk/base/shocker",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    36,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "mercurial": {
+   "definition": "base/quirks/mercurial",
+   "id": "mercurial",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "irrepressible"
+   ],
+   "buffs": [
+    "RESOLVECHECK-5"
+   ],
+   "combat": "quirk/base/mercurial",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    37,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "irrepressible": {
+   "definition": "base/quirks/irrepressible",
+   "id": "irrepressible",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "mercurial"
+   ],
+   "buffs": [
+    "RESOLVECHECK5"
+   ],
+   "combat": "quirk/base/irrepressible",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    38,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "unyielding": {
+   "definition": "base/quirks/unyielding",
+   "id": "unyielding",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "suicidal"
+   ],
+   "buffs": [
+    "DEATHBLOWRESIST10"
+   ],
+   "combat": "quirk/base/unyielding",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    39,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "suicidal": {
+   "definition": "base/quirks/suicidal",
+   "id": "suicidal",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "unyielding"
+   ],
+   "buffs": [
+    "DEATHBLOWRESIST-10"
+   ],
+   "combat": "quirk/base/suicidal",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    40,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "early_riser": {
+   "definition": "base/quirks/early_riser",
+   "id": "early_riser",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "sensitive_to_light"
+   ],
+   "buffs": [
+    "QUIRK_lightabove_SPD_B1"
+   ],
+   "combat": "quirk/base/early_riser",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    41,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "night_owl": {
+   "definition": "base/quirks/night_owl",
+   "id": "night_owl",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "night_blindness"
+   ],
+   "buffs": [
+    "QUIRK_lightbelow_SPD_B1"
+   ],
+   "combat": "quirk/base/night_owl",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    42,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "nocturnal": {
+   "definition": "base/quirks/nocturnal",
+   "id": "nocturnal",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "diurnal"
+   ],
+   "buffs": [
+    "QUIRK_lightabove_SPD_D1"
+   ],
+   "combat": "quirk/base/nocturnal",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    43,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "diurnal": {
+   "definition": "base/quirks/diurnal",
+   "id": "diurnal",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "nocturnal"
+   ],
+   "buffs": [
+    "QUIRK_lightbelow_SPD_D1"
+   ],
+   "combat": "quirk/base/diurnal",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    44,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "night_blindness": {
+   "definition": "base/quirks/night_blindness",
+   "id": "night_blindness",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "night_owl"
+   ],
+   "buffs": [
+    "QUIRK_lightbelow_DMGL_D1",
+    "QUIRK_lightbelow_DMGH_D1"
+   ],
+   "combat": "quirk/base/night_blindness",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    45,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "sensitive_to_light": {
+   "definition": "base/quirks/sensitive_to_light",
+   "id": "sensitive_to_light",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "early_riser"
+   ],
+   "buffs": [
+    "QUIRK_lightabove_DMGL_D1",
+    "QUIRK_lightabove_DMGH_D1"
+   ],
+   "combat": "quirk/base/sensitive_to_light",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    46,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "warrior_of_light": {
+   "definition": "base/quirks/warrior_of_light",
+   "id": "warrior_of_light",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "lurker"
+   ],
+   "buffs": [
+    "QUIRK_lightabove_DMGL_B1",
+    "QUIRK_lightabove_DMGH_B1"
+   ],
+   "combat": "quirk/base/warrior_of_light",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    47,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "lurker": {
+   "definition": "base/quirks/lurker",
+   "id": "lurker",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "warrior_of_light"
+   ],
+   "buffs": [
+    "QUIRK_lightbelow_DMGL_B1",
+    "QUIRK_lightbelow_DMGH_B1"
+   ],
+   "combat": "quirk/base/lurker",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    48,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "second_wind": {
+   "definition": "base/quirks/second_wind",
+   "id": "second_wind",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "tuckered_out"
+   ],
+   "buffs": [
+    "QUIRK_hpbelow_DMGL_B",
+    "QUIRK_hpbelow_DMGH_B"
+   ],
+   "combat": "quirk/base/second_wind",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    49,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "tuckered_out": {
+   "definition": "base/quirks/tuckered_out",
+   "id": "tuckered_out",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "second_wind"
+   ],
+   "buffs": [
+    "QUIRK_hpbelow_DMGL_D",
+    "QUIRK_hpbelow_DMGH_D"
+   ],
+   "combat": "quirk/base/tuckered_out",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    50,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "last_gasp": {
+   "definition": "base/quirks/last_gasp",
+   "id": "last_gasp",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "winded"
+   ],
+   "buffs": [
+    "QUIRK_hpbelow_SPD_B"
+   ],
+   "combat": "quirk/base/last_gasp",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    51,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "winded": {
+   "definition": "base/quirks/winded",
+   "id": "winded",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "last_gasp"
+   ],
+   "buffs": [
+    "QUIRK_hpbelow_SPD_D"
+   ],
+   "combat": "quirk/base/winded",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    52,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "on_guard": {
+   "definition": "base/quirks/on_guard",
+   "id": "on_guard",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "off_guard"
+   ],
+   "buffs": [
+    "QUIRK_firstroundonly_SPD_B",
+    "QUIRK_firstroundonly_DEF_B"
+   ],
+   "combat": "quirk/base/on_guard",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    53,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "off_guard": {
+   "definition": "base/quirks/off_guard",
+   "id": "off_guard",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "on_guard"
+   ],
+   "buffs": [
+    "QUIRK_firstroundonly_SPD_D",
+    "QUIRK_firstroundonly_DEF_D"
+   ],
+   "combat": "quirk/base/off_guard",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    54,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "clutch_hitter": {
+   "definition": "base/quirks/clutch_hitter",
+   "id": "clutch_hitter",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "dud_hitter"
+   ],
+   "buffs": [
+    "QUIRK_hpbelow_CRIT_B"
+   ],
+   "combat": "quirk/base/clutch_hitter",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    55,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "dud_hitter": {
+   "definition": "base/quirks/dud_hitter",
+   "id": "dud_hitter",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "clutch_hitter"
+   ],
+   "buffs": [
+    "QUIRK_hpbelow_CRIT_D"
+   ],
+   "combat": "quirk/base/dud_hitter",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    56,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "stress_faster": {
+   "definition": "base/quirks/stress_faster",
+   "id": "stress_faster",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "stress_eater"
+   ],
+   "buffs": [
+    "QUIRK_stress_above_EATING_B"
+   ],
+   "combat": "quirk/base/stress_faster",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    57,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "stress_eater": {
+   "definition": "base/quirks/stress_eater",
+   "id": "stress_eater",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "stress_faster"
+   ],
+   "buffs": [
+    "QUIRK_stress_above_EATING_D"
+   ],
+   "combat": "quirk/base/stress_eater",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    58,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "photomania": {
+   "definition": "base/quirks/photomania",
+   "id": "photomania",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_lightabove_STRESSDMG_B"
+   ],
+   "combat": "quirk/base/photomania",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    59,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "lygophobia": {
+   "definition": "base/quirks/lygophobia",
+   "id": "lygophobia",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_lightbelow_STRESSDMG_D"
+   ],
+   "combat": "quirk/base/lygophobia",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    60,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "phengophobia": {
+   "definition": "base/quirks/phengophobia",
+   "id": "phengophobia",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_lightabove_STRESSDMG_D"
+   ],
+   "combat": "quirk/base/phengophobia",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    61,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "zoophobia": {
+   "definition": "base/quirks/zoophobia",
+   "id": "zoophobia",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_monsterType_beast_STRESSDMG_D2"
+   ],
+   "combat": "quirk/base/zoophobia",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    62,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "thanatophobia": {
+   "definition": "base/quirks/thanatophobia",
+   "id": "thanatophobia",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_hpbelow_STRESSDMG_D"
+   ],
+   "combat": "quirk/base/thanatophobia",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    63,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "satanophobia": {
+   "definition": "base/quirks/satanophobia",
+   "id": "satanophobia",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_monsterType_unholy_STRESSDMG_D2"
+   ],
+   "combat": "quirk/base/satanophobia",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    64,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "automatonophobia": {
+   "definition": "base/quirks/automatonophobia",
+   "id": "automatonophobia",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_monsterType_man_STRESSDMG_D2"
+   ],
+   "combat": "quirk/base/automatonophobia",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    65,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "back_tracker": {
+   "definition": "base/quirks/back_tracker",
+   "id": "back_tracker",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_walking_backwards_STRESSDMG_B"
+   ],
+   "combat": "quirk/base/back_tracker",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    66,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "claustrophobia": {
+   "definition": "base/quirks/claustrophobia",
+   "id": "claustrophobia",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_corridor_STRESSDMG_D"
+   ],
+   "combat": null,
+   "source": [
+    "shared/quirk/quirk_library.json",
+    67,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "bad_humours": {
+   "definition": "base/quirks/bad_humours",
+   "id": "bad_humours",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "MAXHP-20"
+   ],
+   "combat": "dd1r1_a81cbe8bb7ffc20269e5e37cd14f37fa",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    68,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "creeping_cough": {
+   "definition": "base/quirks/creeping_cough",
+   "id": "creeping_cough",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "DMGL-20",
+    "DMGH-20"
+   ],
+   "combat": "dd1r1_7fcd7997087d7e7aef06dcb316735982",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    69,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "hemophilia": {
+   "definition": "base/quirks/hemophilia",
+   "id": "hemophilia",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "BLEEDRESIST-50"
+   ],
+   "combat": "dd1r1_b7e929f7ef604c35ad780ce450e6d2c8",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    70,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "the_runs": {
+   "definition": "base/quirks/the_runs",
+   "id": "the_runs",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "DEF-20",
+    "MAXHP-10"
+   ],
+   "combat": "dd1r1_27feac36be9f36471c9965ab1d17d014",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    71,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "wasting_sickness": {
+   "definition": "base/quirks/wasting_sickness",
+   "id": "wasting_sickness",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "DISEASERESIST-50"
+   ],
+   "combat": "dd1r1_1e4564b822866488e09d55feada0ac4e",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    72,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "tetanus": {
+   "definition": "base/quirks/tetanus",
+   "id": "tetanus",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "ACC-5",
+    "CRIT-5"
+   ],
+   "combat": "dd1r1_ee3da83db4ce2dfe94144e156fa29a7e",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    73,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "rabies": {
+   "definition": "base/quirks/rabies",
+   "id": "rabies",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "ACC-10",
+    "DMGL15",
+    "DMGH15"
+   ],
+   "combat": "dd1r1_3473450f9a479ef79da0a7e3ac1ac698",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    74,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "syphilis": {
+   "definition": "base/quirks/syphilis",
+   "id": "syphilis",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "ACC-5",
+    "DMGL-10",
+    "DMGH-10",
+    "MAXHP-10"
+   ],
+   "combat": "dd1r1_3ee287b4cd2a90225f6970d29aed98bf",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    75,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "stomach_cramp": {
+   "definition": "base/quirks/stomach_cramp",
+   "id": "stomach_cramp",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "fast_healer"
+   ],
+   "buffs": [
+    "QUIRK_in_camp_HPRECOVERY_D"
+   ],
+   "combat": "dd1r1_6e626691967909e69e5352dbd63cf73d",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    76,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "bulimic": {
+   "definition": "base/quirks/bulimic",
+   "id": "bulimic",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "stout"
+   ],
+   "buffs": [
+    "QUIRK_in_camp_HPRECOVERY_D"
+   ],
+   "combat": "dd1r1_a2353e8e527cb8d55c08ca3443b203e8",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    77,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "lethargy": {
+   "definition": "base/quirks/lethargy",
+   "id": "lethargy",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "SPD-4"
+   ],
+   "combat": "dd1r1_dd817fc34abd8ea8a636a2269919bef1",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    78,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "spotted_fever": {
+   "definition": "base/quirks/spotted_fever",
+   "id": "spotted_fever",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "BLIGHTRESIST-50"
+   ],
+   "combat": "dd1r1_c8df7d9ef608ef187307d58d404c85e9",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    79,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "vertigo": {
+   "definition": "base/quirks/vertigo",
+   "id": "vertigo",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "MOVERESIST-50"
+   ],
+   "combat": "dd1r1_8dd5ebec650cb5f78a8d1bc9566f4526",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    80,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "vampiric_spirits": {
+   "definition": "base/quirks/vampiric_spirits",
+   "id": "vampiric_spirits",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "DEBUFFRESIST-50"
+   ],
+   "combat": "dd1r1_b4b9dd3fbc5fc2d0eefc53360e34cc1f",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    81,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "ennui": {
+   "definition": "base/quirks/ennui",
+   "id": "ennui",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_RESOLVECHECK_D"
+   ],
+   "combat": "dd1r1_cdfe8112cd3c2f9534acfb8b19d95869",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    82,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "the_ague": {
+   "definition": "base/quirks/the_ague",
+   "id": "the_ague",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "DMGL-10",
+    "DMGH-10",
+    "SPD-3",
+    "MAXHP-10"
+   ],
+   "combat": "dd1r1_0a73e3c5d357123e008f5142f84672bb",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    83,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "hysterical_blindness": {
+   "definition": "base/quirks/hysterical_blindness",
+   "id": "hysterical_blindness",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_stress_above_ACC_D"
+   ],
+   "combat": "dd1r1_ab1fc8048ecde372d4c877918262b936",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    84,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "scurvy": {
+   "definition": "base/quirks/scurvy",
+   "id": "scurvy",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "BLEEDRESIST-40",
+    "MOVERESIST-40"
+   ],
+   "combat": "dd1r1_1cb99526765638f6365ee3617d18053f",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    85,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "the_worries": {
+   "definition": "base/quirks/the_worries",
+   "id": "the_worries",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "STRESSDMG30"
+   ],
+   "combat": "dd1r1_4fc7af00dd7a9f7bf94362d88bdda814",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    86,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "the_fits": {
+   "definition": "base/quirks/the_fits",
+   "id": "the_fits",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "SPD3",
+    "ACC-5",
+    "CRIT-5"
+   ],
+   "combat": "dd1r1_c19304478393867ce3eb77f6e7860bd6",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    87,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "tapeworm": {
+   "definition": "base/quirks/tapeworm",
+   "id": "tapeworm",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "TRINKET_EATSASTWO"
+   ],
+   "combat": "dd1r1_e1f6b487cf84614acf327ef80f4f4c61",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    88,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "the_red_plague": {
+   "definition": "base/quirks/the_red_plague",
+   "id": "the_red_plague",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "BLEEDRESIST-75",
+    "MAXHP-10",
+    "CRIT-5"
+   ],
+   "combat": "dd1r1_a98438481a3ec7bf48cc010673c56126",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    89,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "the_black_plague": {
+   "definition": "base/quirks/the_black_plague",
+   "id": "the_black_plague",
+   "slot": "disease",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "BLIGHTRESIST-75",
+    "DISEASERESIST-75",
+    "MAXHP-10",
+    "SPD-5"
+   ],
+   "combat": "dd1r1_7bb9ec57eb909b72c7c341993114bbdb",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    90,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "dark_temptation": {
+   "definition": "base/quirks/dark_temptation",
+   "id": "dark_temptation",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/dark_temptation",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    91,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "guilty_conscience": {
+   "definition": "base/quirks/guilty_conscience",
+   "id": "guilty_conscience",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/guilty_conscience",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    92,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "kleptomaniac": {
+   "definition": "base/quirks/kleptomaniac",
+   "id": "kleptomaniac",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/kleptomaniac",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    93,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "bloodthirsty": {
+   "definition": "base/quirks/bloodthirsty",
+   "id": "bloodthirsty",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/bloodthirsty",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    94,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "hieromania": {
+   "definition": "base/quirks/hieromania",
+   "id": "hieromania",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/hieromania",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    95,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "curious": {
+   "definition": "base/quirks/curious",
+   "id": "curious",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/curious",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    96,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "ablutomania": {
+   "definition": "base/quirks/ablutomania",
+   "id": "ablutomania",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/ablutomania",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    97,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "dacnomania": {
+   "definition": "base/quirks/dacnomania",
+   "id": "dacnomania",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/dacnomania",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    98,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "egomania": {
+   "definition": "base/quirks/egomania",
+   "id": "egomania",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/egomania",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    99,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "hylomania": {
+   "definition": "base/quirks/hylomania",
+   "id": "hylomania",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/hylomania",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    100,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "sitiomania": {
+   "definition": "base/quirks/sitiomania",
+   "id": "sitiomania",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/sitiomania",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    101,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "plutomania": {
+   "definition": "base/quirks/plutomania",
+   "id": "plutomania",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/plutomania",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    102,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "necromania": {
+   "definition": "base/quirks/necromania",
+   "id": "necromania",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/necromania",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    103,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "dipsomania": {
+   "definition": "base/quirks/dipsomania",
+   "id": "dipsomania",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "resolution"
+   ],
+   "buffs": [],
+   "combat": "quirk/base/dipsomania",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    104,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "paranormania": {
+   "definition": "base/quirks/paranormania",
+   "id": "paranormania",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/paranormania",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    105,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "demonomania": {
+   "definition": "base/quirks/demonomania",
+   "id": "demonomania",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/demonomania",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    106,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "hagiomania": {
+   "definition": "base/quirks/hagiomania",
+   "id": "hagiomania",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/hagiomania",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    107,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "compulsive": {
+   "definition": "base/quirks/compulsive",
+   "id": "compulsive",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/compulsive",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    108,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "corvids_curiosity": {
+   "definition": "base/quirks/corvids_curiosity",
+   "id": "corvids_curiosity",
+   "slot": "negative",
+   "weight": 0,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/corvids_curiosity",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    109,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "corvids_appetite": {
+   "definition": "base/quirks/corvids_appetite",
+   "id": "corvids_appetite",
+   "slot": "negative",
+   "weight": 0,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "CROW_QUIRK_EATSASTWO"
+   ],
+   "combat": "quirk/base/corvids_appetite",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    110,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "corvids_blindness": {
+   "definition": "base/quirks/corvids_blindness",
+   "id": "corvids_blindness",
+   "slot": "negative",
+   "weight": 0,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "CROW_QUIRK_LIGHTBLINDED_DEBUFF"
+   ],
+   "combat": "quirk/base/corvids_blindness",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    111,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "corvids_grace": {
+   "definition": "base/quirks/corvids_grace",
+   "id": "corvids_grace",
+   "slot": "positive",
+   "weight": 0,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "CROW_QUIRK_DEF_BUFF",
+    "CROW_QUIRK_MOVERESIST_BUFF"
+   ],
+   "combat": "quirk/base/corvids_grace",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    112,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "corvids_eye": {
+   "definition": "base/quirks/corvids_eye",
+   "id": "corvids_eye",
+   "slot": "positive",
+   "weight": 0,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "CROW_QUIRK_ACC_BUFF",
+    "CROW_QUIRK_SCOUTING_BUFF"
+   ],
+   "combat": "quirk/base/corvids_eye",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    113,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "corvids_resilience": {
+   "definition": "base/quirks/corvids_resilience",
+   "id": "corvids_resilience",
+   "slot": "positive",
+   "weight": 0,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "CROW_QUIRK_DISEASERESIST_BUFF"
+   ],
+   "combat": "quirk/base/corvids_resilience",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    114,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "alcoholism": {
+   "definition": "base/quirks/alcoholism",
+   "id": "alcoholism",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "resolution",
+    "gambler",
+    "love_interest",
+    "enlightened",
+    "god_fearing",
+    "flagellant"
+   ],
+   "buffs": [],
+   "combat": "quirk/base/alcoholism",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    115,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "gambler": {
+   "definition": "base/quirks/gambler",
+   "id": "gambler",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "alcoholism",
+    "love_interest",
+    "enlightened",
+    "god_fearing",
+    "flagellant"
+   ],
+   "buffs": [],
+   "combat": "quirk/base/gambler",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    116,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "love_interest": {
+   "definition": "base/quirks/love_interest",
+   "id": "love_interest",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "alcoholism",
+    "gambler",
+    "enlightened",
+    "god_fearing",
+    "flagellant"
+   ],
+   "buffs": [],
+   "combat": "quirk/base/love_interest",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    117,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "enlightened": {
+   "definition": "base/quirks/enlightened",
+   "id": "enlightened",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "alcoholism",
+    "gambler",
+    "love_interest",
+    "god_fearing",
+    "flagellant",
+    "unquiet_mind"
+   ],
+   "buffs": [],
+   "combat": "quirk/base/enlightened",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    118,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "god_fearing": {
+   "definition": "base/quirks/god_fearing",
+   "id": "god_fearing",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "witness",
+    "faithless",
+    "alcoholism",
+    "gambler",
+    "love_interest",
+    "enlightened",
+    "flagellant"
+   ],
+   "buffs": [],
+   "combat": "quirk/base/god_fearing",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    119,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "flagellant": {
+   "definition": "base/quirks/flagellant",
+   "id": "flagellant",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "faithless",
+    "alcoholism",
+    "gambler",
+    "love_interest",
+    "enlightened",
+    "god_fearing"
+   ],
+   "buffs": [],
+   "combat": "quirk/base/flagellant",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    120,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "resolution": {
+   "definition": "base/quirks/resolution",
+   "id": "resolution",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "alcoholism",
+    "dipsomania"
+   ],
+   "buffs": [],
+   "combat": "quirk/base/resolution",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    121,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "known_cheat": {
+   "definition": "base/quirks/known_cheat",
+   "id": "known_cheat",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/known_cheat",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    122,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "deviant_tastes": {
+   "definition": "base/quirks/deviant_tastes",
+   "id": "deviant_tastes",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [],
+   "combat": "quirk/base/deviant_tastes",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    123,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "unquiet_mind": {
+   "definition": "base/quirks/unquiet_mind",
+   "id": "unquiet_mind",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "enlightened"
+   ],
+   "buffs": [],
+   "combat": "quirk/base/unquiet_mind",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    124,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "witness": {
+   "definition": "base/quirks/witness",
+   "id": "witness",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "god_fearing"
+   ],
+   "buffs": [],
+   "combat": "quirk/base/witness",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    125,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "faithless": {
+   "definition": "base/quirks/faithless",
+   "id": "faithless",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "flagellant",
+    "god_fearing"
+   ],
+   "buffs": [],
+   "combat": "quirk/base/faithless",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    126,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "bad_gambler": {
+   "definition": "base/quirks/bad_gambler",
+   "id": "bad_gambler",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "skilled_gambler"
+   ],
+   "buffs": [
+    "bad_gambler_gold",
+    "bad_gambler_trinket"
+   ],
+   "combat": "quirk/base/bad_gambler",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    127,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "skilled_gambler": {
+   "definition": "base/quirks/skilled_gambler",
+   "id": "skilled_gambler",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "bad_gambler"
+   ],
+   "buffs": [
+    "skilled_gambler_gold",
+    "skilled_gambler_trinket"
+   ],
+   "combat": "quirk/base/skilled_gambler",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    128,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "improved_balance": {
+   "definition": "base/quirks/improved_balance",
+   "id": "improved_balance",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "MOVERESIST15"
+   ],
+   "combat": "quirk/base/improved_balance",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    129,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "meditator": {
+   "definition": "base/quirks/meditator",
+   "id": "meditator",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_activity_meditation_STRESSRECOVERY_B",
+    "TRINKET_STRESSRECOVERYCAMPING_B1"
+   ],
+   "combat": "quirk/base/meditator",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    130,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "calm": {
+   "definition": "base/quirks/calm",
+   "id": "calm",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_firstroundonly_DMGL_D2",
+    "QUIRK_firstroundonly_DMGH_D2"
+   ],
+   "combat": "quirk/base/calm",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    131,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "weapons_haggler": {
+   "definition": "base/quirks/weapons_haggler",
+   "id": "weapons_haggler",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_weapon_UPGRADEDISCOUNT_B"
+   ],
+   "combat": "quirk/base/weapons_haggler",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    132,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "armor_haggler": {
+   "definition": "base/quirks/armor_haggler",
+   "id": "armor_haggler",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_armour_UPGRADEDISCOUNT_B"
+   ],
+   "combat": "quirk/base/armor_haggler",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    133,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "nymphomania": {
+   "definition": "base/quirks/nymphomania",
+   "id": "nymphomania",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_activity_brothel_STRESSRECOVERY_B"
+   ],
+   "combat": "quirk/base/nymphomania",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    134,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "fast_healer": {
+   "definition": "base/quirks/fast_healer",
+   "id": "fast_healer",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "stomach_cramp"
+   ],
+   "buffs": [
+    "QUIRK_in_camp_HPRECOVERY_B"
+   ],
+   "combat": "quirk/base/fast_healer",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    135,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "stout": {
+   "definition": "base/quirks/stout",
+   "id": "stout",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "bulimic"
+   ],
+   "buffs": [
+    "QUIRK_in_camp_HPRECOVERY_B1"
+   ],
+   "combat": "quirk/base/stout",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    136,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "gift_of_the_healer": {
+   "definition": "base/quirks/gift_of_the_healer",
+   "id": "gift_of_the_healer",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_camp_HPRECOVERY_B2"
+   ],
+   "combat": "quirk/base/gift_of_the_healer",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    137,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "fear_of_eldritch": {
+   "definition": "base/quirks/fear_of_eldritch",
+   "id": "fear_of_eldritch",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "hatred_of_eldritch",
+    "slayer_of_eldritch"
+   ],
+   "buffs": [
+    "QUIRK_monsterType_eldritch_STRESSDMG_D1",
+    "QUIRK_monsterType_eldritch_ACC_D"
+   ],
+   "combat": "quirk/base/fear_of_eldritch",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    138,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "fear_of_unholy": {
+   "definition": "base/quirks/fear_of_unholy",
+   "id": "fear_of_unholy",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "hatred_of_unholy",
+    "slayer_of_unholy"
+   ],
+   "buffs": [
+    "QUIRK_monsterType_unholy_STRESSDMG_D1",
+    "QUIRK_monsterType_unholy_ACC_D"
+   ],
+   "combat": "quirk/base/fear_of_unholy",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    139,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "fear_of_man": {
+   "definition": "base/quirks/fear_of_man",
+   "id": "fear_of_man",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "hatred_of_man",
+    "slayer_of_man"
+   ],
+   "buffs": [
+    "QUIRK_monsterType_man_STRESSDMG_D1",
+    "QUIRK_monsterType_man_ACC_D"
+   ],
+   "combat": "quirk/base/fear_of_man",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    140,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "fear_of_beast": {
+   "definition": "base/quirks/fear_of_beast",
+   "id": "fear_of_beast",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "hatred_of_beast",
+    "slayer_of_beast"
+   ],
+   "buffs": [
+    "QUIRK_monsterType_beast_STRESSDMG_D1",
+    "QUIRK_monsterType_beast_ACC_D"
+   ],
+   "combat": "quirk/base/fear_of_beast",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    141,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "hatred_of_eldritch": {
+   "definition": "base/quirks/hatred_of_eldritch",
+   "id": "hatred_of_eldritch",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "fear_of_eldritch"
+   ],
+   "buffs": [
+    "QUIRK_monsterType_eldritch_DMGL_B",
+    "QUIRK_monsterType_eldritch_DMGH_B",
+    "QUIRK_monsterType_eldritch_STRESSDMG_B"
+   ],
+   "combat": "quirk/base/hatred_of_eldritch",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    142,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "hatred_of_unholy": {
+   "definition": "base/quirks/hatred_of_unholy",
+   "id": "hatred_of_unholy",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "fear_of_unholy"
+   ],
+   "buffs": [
+    "QUIRK_monsterType_unholy_DMGL_B",
+    "QUIRK_monsterType_unholy_DMGH_B",
+    "QUIRK_monsterType_unholy_STRESSDMG_B"
+   ],
+   "combat": "quirk/base/hatred_of_unholy",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    143,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "hatred_of_man": {
+   "definition": "base/quirks/hatred_of_man",
+   "id": "hatred_of_man",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "fear_of_man"
+   ],
+   "buffs": [
+    "QUIRK_monsterType_man_DMGL_B",
+    "QUIRK_monsterType_man_DMGH_B",
+    "QUIRK_monsterType_man_STRESSDMG_B"
+   ],
+   "combat": "quirk/base/hatred_of_man",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    144,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "hatred_of_beast": {
+   "definition": "base/quirks/hatred_of_beast",
+   "id": "hatred_of_beast",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "fear_of_beast"
+   ],
+   "buffs": [
+    "QUIRK_monsterType_beast_DMGL_B",
+    "QUIRK_monsterType_beast_DMGH_B",
+    "QUIRK_monsterType_beast_STRESSDMG_B"
+   ],
+   "combat": "quirk/base/hatred_of_beast",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    145,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "slayer_of_eldritch": {
+   "definition": "base/quirks/slayer_of_eldritch",
+   "id": "slayer_of_eldritch",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "fear_of_eldritch"
+   ],
+   "buffs": [
+    "QUIRK_monsterType_eldritch_ACC_B",
+    "QUIRK_monsterType_eldritch_CRIT_B"
+   ],
+   "combat": "quirk/base/slayer_of_eldritch",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    146,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "slayer_of_unholy": {
+   "definition": "base/quirks/slayer_of_unholy",
+   "id": "slayer_of_unholy",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "fear_of_unholy"
+   ],
+   "buffs": [
+    "QUIRK_monsterType_unholy_ACC_B",
+    "QUIRK_monsterType_unholy_CRIT_B"
+   ],
+   "combat": "quirk/base/slayer_of_unholy",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    147,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "slayer_of_man": {
+   "definition": "base/quirks/slayer_of_man",
+   "id": "slayer_of_man",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "fear_of_man"
+   ],
+   "buffs": [
+    "QUIRK_monsterType_man_ACC_B",
+    "QUIRK_monsterType_man_CRIT_B"
+   ],
+   "combat": "quirk/base/slayer_of_man",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    148,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "slayer_of_beast": {
+   "definition": "base/quirks/slayer_of_beast",
+   "id": "slayer_of_beast",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "fear_of_beast"
+   ],
+   "buffs": [
+    "QUIRK_monsterType_beast_ACC_B",
+    "QUIRK_monsterType_beast_CRIT_B"
+   ],
+   "combat": "quirk/base/slayer_of_beast",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    149,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "ruins_explorer": {
+   "definition": "base/quirks/ruins_explorer",
+   "id": "ruins_explorer",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_dungeon_crypts_SCOUTING_B2"
+   ],
+   "combat": "quirk/base/ruins_explorer",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    150,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "warren_explorer": {
+   "definition": "base/quirks/warren_explorer",
+   "id": "warren_explorer",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_dungeon_warrens_SCOUTING_B2"
+   ],
+   "combat": "quirk/base/warren_explorer",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    151,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "weald_explorer": {
+   "definition": "base/quirks/weald_explorer",
+   "id": "weald_explorer",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_dungeon_weald_SCOUTING_B2"
+   ],
+   "combat": "quirk/base/weald_explorer",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    152,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "cove_explorer": {
+   "definition": "base/quirks/cove_explorer",
+   "id": "cove_explorer",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_dungeon_cove_SCOUTING_B2"
+   ],
+   "combat": "quirk/base/cove_explorer",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    153,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "ruins_adventurer": {
+   "definition": "base/quirks/ruins_adventurer",
+   "id": "ruins_adventurer",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "ruins_phobe"
+   ],
+   "buffs": [
+    "QUIRK_in_dungeon_crypts_STRESSDMG_B"
+   ],
+   "combat": "quirk/base/ruins_adventurer",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    154,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "warren_adventurer": {
+   "definition": "base/quirks/warren_adventurer",
+   "id": "warren_adventurer",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "warren_phobe"
+   ],
+   "buffs": [
+    "QUIRK_in_dungeon_warrens_STRESSDMG_B"
+   ],
+   "combat": "quirk/base/warren_adventurer",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    155,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "weald_adventurer": {
+   "definition": "base/quirks/weald_adventurer",
+   "id": "weald_adventurer",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "weald_phobe"
+   ],
+   "buffs": [
+    "QUIRK_in_dungeon_weald_STRESSDMG_B"
+   ],
+   "combat": "quirk/base/weald_adventurer",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    156,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "cove_adventurer": {
+   "definition": "base/quirks/cove_adventurer",
+   "id": "cove_adventurer",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "cove_phobe"
+   ],
+   "buffs": [
+    "QUIRK_in_dungeon_cove_STRESSDMG_B"
+   ],
+   "combat": "quirk/base/cove_adventurer",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    157,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "ruins_scrounger": {
+   "definition": "base/quirks/ruins_scrounger",
+   "id": "ruins_scrounger",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_dungeon_crypts_SCOUTING_B"
+   ],
+   "combat": "quirk/base/ruins_scrounger",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    158,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "warren_scrounger": {
+   "definition": "base/quirks/warren_scrounger",
+   "id": "warren_scrounger",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_dungeon_warrens_SCOUTING_B"
+   ],
+   "combat": "quirk/base/warren_scrounger",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    159,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "weald_scrounger": {
+   "definition": "base/quirks/weald_scrounger",
+   "id": "weald_scrounger",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_dungeon_weald_SCOUTING_B"
+   ],
+   "combat": "quirk/base/weald_scrounger",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    160,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "cove_scrounger": {
+   "definition": "base/quirks/cove_scrounger",
+   "id": "cove_scrounger",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_dungeon_cove_SCOUTING_B"
+   ],
+   "combat": "quirk/base/cove_scrounger",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    161,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "ruins_tactician": {
+   "definition": "base/quirks/ruins_tactician",
+   "id": "ruins_tactician",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_dungeon_crypts_DMGL_B",
+    "QUIRK_in_dungeon_crypts_DMGH_B"
+   ],
+   "combat": "quirk/base/ruins_tactician",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    162,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "warren_tactician": {
+   "definition": "base/quirks/warren_tactician",
+   "id": "warren_tactician",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_dungeon_warrens_DMGL_B",
+    "QUIRK_in_dungeon_warrens_DMGH_B"
+   ],
+   "combat": "quirk/base/warren_tactician",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    163,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "weald_tactician": {
+   "definition": "base/quirks/weald_tactician",
+   "id": "weald_tactician",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_dungeon_weald_DMGL_B",
+    "QUIRK_in_dungeon_weald_DMGH_B"
+   ],
+   "combat": "quirk/base/weald_tactician",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    164,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "cove_tactician": {
+   "definition": "base/quirks/cove_tactician",
+   "id": "cove_tactician",
+   "slot": "positive",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [],
+   "buffs": [
+    "QUIRK_in_dungeon_cove_DMGL_B",
+    "QUIRK_in_dungeon_cove_DMGH_B"
+   ],
+   "combat": "quirk/base/cove_tactician",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    165,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "ruins_phobe": {
+   "definition": "base/quirks/ruins_phobe",
+   "id": "ruins_phobe",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "ruins_adventurer"
+   ],
+   "buffs": [
+    "QUIRK_in_dungeon_crypts_STRESSDMG_D"
+   ],
+   "combat": "quirk/base/ruins_phobe",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    166,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "warren_phobe": {
+   "definition": "base/quirks/warren_phobe",
+   "id": "warren_phobe",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "warren_adventurer"
+   ],
+   "buffs": [
+    "QUIRK_in_dungeon_warrens_STRESSDMG_D"
+   ],
+   "combat": "quirk/base/warren_phobe",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    167,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "weald_phobe": {
+   "definition": "base/quirks/weald_phobe",
+   "id": "weald_phobe",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "weald_adventurer"
+   ],
+   "buffs": [
+    "QUIRK_in_dungeon_weald_STRESSDMG_D"
+   ],
+   "combat": "quirk/base/weald_phobe",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    168,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  },
+  "cove_phobe": {
+   "definition": "base/quirks/cove_phobe",
+   "id": "cove_phobe",
+   "slot": "negative",
+   "weight": 1,
+   "replace": true,
+   "activity": true,
+   "conflicts": [
+    "cove_adventurer"
+   ],
+   "buffs": [
+    "QUIRK_in_dungeon_cove_STRESSDMG_D"
+   ],
+   "combat": "quirk/base/cove_phobe",
+   "source": [
+    "shared/quirk/quirk_library.json",
+    169,
+    "1057eb8e3f3961d65fe1e1e6396b7a5a0fb608247765258d210d360205141240"
+   ]
+  }
+ },
+ "caps": {
+  "positive": 5,
+  "negative": 5,
+  "disease": 3
+ },
+ "locks": {
+  "positive": 3,
+  "negative": 3
+ },
+ "resist_base": 10000,
+ "rules_sha": "8424a98e38dc414a69f01eedfbc089c98774da3efc818a0cead0835f69b97a03",
+ "growth": {
+  "abomination": {
+   "definition": "dd1/base/abomination",
+   "evidence": "projected; unverified",
+   "trap": 1000,
+   "levels": [
+    0,
+    2,
+    8,
+    14,
+    24,
+    36,
+    48
+   ],
+   "weapons": 5,
+   "armours": 5,
+   "curves": {
+    "stun_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "blight_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "debuff_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "bleed_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "move_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "disease_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "death_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "trap_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ]
+   }
+  },
+  "antiquarian": {
+   "definition": "dd1/base/antiquarian",
+   "evidence": "projected; unverified",
+   "trap": 1000,
+   "levels": [
+    0,
+    2,
+    8,
+    14,
+    24,
+    36,
+    48
+   ],
+   "weapons": 5,
+   "armours": 5,
+   "curves": {
+    "stun_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "blight_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "debuff_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "bleed_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "move_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "disease_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "death_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "trap_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ]
+   }
+  },
+  "arbalest": {
+   "definition": "dd1/base/arbalest",
+   "evidence": "projected; unverified",
+   "trap": 1000,
+   "levels": [
+    0,
+    2,
+    8,
+    14,
+    24,
+    36,
+    48
+   ],
+   "weapons": 5,
+   "armours": 5,
+   "curves": {
+    "stun_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "blight_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "debuff_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "bleed_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "move_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "disease_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "death_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "trap_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ]
+   }
+  },
+  "bounty_hunter": {
+   "definition": "dd1/base/bounty_hunter",
+   "evidence": "projected; unverified",
+   "trap": 4000,
+   "levels": [
+    0,
+    2,
+    8,
+    14,
+    24,
+    36,
+    48
+   ],
+   "weapons": 5,
+   "armours": 5,
+   "curves": {
+    "stun_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "blight_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "debuff_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "bleed_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "move_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "disease_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "death_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "trap_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ]
+   }
+  },
+  "crusader": {
+   "definition": "dd1/base/crusader",
+   "evidence": "projected; unverified",
+   "trap": 1000,
+   "levels": [
+    0,
+    2,
+    8,
+    14,
+    24,
+    36,
+    48
+   ],
+   "weapons": 5,
+   "armours": 5,
+   "curves": {
+    "stun_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "blight_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "debuff_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "bleed_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "move_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "disease_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "death_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "trap_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ]
+   }
+  },
+  "grave_robber": {
+   "definition": "dd1/base/grave_robber",
+   "evidence": "projected; unverified",
+   "trap": 5000,
+   "levels": [
+    0,
+    2,
+    8,
+    14,
+    24,
+    36,
+    48
+   ],
+   "weapons": 5,
+   "armours": 5,
+   "curves": {
+    "stun_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "blight_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "debuff_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "bleed_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "move_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "disease_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "death_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "trap_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ]
+   }
+  },
+  "hellion": {
+   "definition": "dd1/base/hellion",
+   "evidence": "projected; unverified",
+   "trap": 2000,
+   "levels": [
+    0,
+    2,
+    8,
+    14,
+    24,
+    36,
+    48
+   ],
+   "weapons": 5,
+   "armours": 5,
+   "curves": {
+    "stun_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "blight_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "debuff_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "bleed_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "move_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "disease_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "death_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "trap_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ]
+   }
+  },
+  "highwayman": {
+   "definition": "dd1/base/highwayman",
+   "evidence": "33 panel",
+   "trap": 4000,
+   "levels": [
+    0,
+    2,
+    8,
+    14,
+    24,
+    36,
+    48
+   ],
+   "weapons": 5,
+   "armours": 5,
+   "curves": {
+    "stun_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "blight_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "debuff_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "bleed_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "move_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "disease_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "death_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "trap_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ]
+   }
+  },
+  "houndmaster": {
+   "definition": "dd1/base/houndmaster",
+   "evidence": "projected; unverified",
+   "trap": 4000,
+   "levels": [
+    0,
+    2,
+    8,
+    14,
+    24,
+    36,
+    48
+   ],
+   "weapons": 5,
+   "armours": 5,
+   "curves": {
+    "stun_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "blight_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "debuff_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "bleed_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "move_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "disease_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "death_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "trap_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ]
+   }
+  },
+  "jester": {
+   "definition": "dd1/base/jester",
+   "evidence": "projected; unverified",
+   "trap": 3000,
+   "levels": [
+    0,
+    2,
+    8,
+    14,
+    24,
+    36,
+    48
+   ],
+   "weapons": 5,
+   "armours": 5,
+   "curves": {
+    "stun_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "blight_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "debuff_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "bleed_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "move_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "disease_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "death_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "trap_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ]
+   }
+  },
+  "leper": {
+   "definition": "dd1/base/leper",
+   "evidence": "projected; unverified",
+   "trap": 1000,
+   "levels": [
+    0,
+    2,
+    8,
+    14,
+    24,
+    36,
+    48
+   ],
+   "weapons": 5,
+   "armours": 5,
+   "curves": {
+    "stun_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "blight_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "debuff_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "bleed_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "move_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "disease_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "death_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "trap_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ]
+   }
+  },
+  "man_at_arms": {
+   "definition": "dd1/base/man_at_arms",
+   "evidence": "projected; unverified",
+   "trap": 1000,
+   "levels": [
+    0,
+    2,
+    8,
+    14,
+    24,
+    36,
+    48
+   ],
+   "weapons": 5,
+   "armours": 5,
+   "curves": {
+    "stun_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "blight_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "debuff_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "bleed_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "move_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "disease_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "death_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "trap_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ]
+   }
+  },
+  "occultist": {
+   "definition": "dd1/base/occultist",
+   "evidence": "projected; unverified",
+   "trap": 1000,
+   "levels": [
+    0,
+    2,
+    8,
+    14,
+    24,
+    36,
+    48
+   ],
+   "weapons": 5,
+   "armours": 5,
+   "curves": {
+    "stun_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "blight_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "debuff_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "bleed_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "move_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "disease_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "death_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "trap_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ]
+   }
+  },
+  "plague_doctor": {
+   "definition": "dd1/base/plague_doctor",
+   "evidence": "projected; unverified",
+   "trap": 2000,
+   "levels": [
+    0,
+    2,
+    8,
+    14,
+    24,
+    36,
+    48
+   ],
+   "weapons": 5,
+   "armours": 5,
+   "curves": {
+    "stun_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "blight_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "debuff_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "bleed_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "move_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "disease_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "death_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "trap_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ]
+   }
+  },
+  "vestal": {
+   "definition": "dd1/base/vestal",
+   "evidence": "projected; unverified",
+   "trap": 1000,
+   "levels": [
+    0,
+    2,
+    8,
+    14,
+    24,
+    36,
+    48
+   ],
+   "weapons": 5,
+   "armours": 5,
+   "curves": {
+    "stun_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "blight_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "debuff_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "bleed_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "move_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ],
+    "disease_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "death_resist": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "trap_resist": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000
+    ]
+   }
+  }
+ },
+ "pack": "c6b48bc2e81de9bccd6a3c646521acbf02fd037f97a748df219a7f40ca24dcc7",
+ "pending_scopes": {
+  "stress_faster": [
+   "耗粮"
+  ],
+  "stress_eater": [
+   "耗粮"
+  ],
+  "back_tracker": [
+   "倒退行军"
+  ],
+  "dark_temptation": [
+   "奇物"
+  ],
+  "guilty_conscience": [
+   "奇物"
+  ],
+  "kleptomaniac": [
+   "奇物"
+  ],
+  "bloodthirsty": [
+   "奇物"
+  ],
+  "hieromania": [
+   "奇物"
+  ],
+  "curious": [
+   "奇物"
+  ],
+  "ablutomania": [
+   "奇物"
+  ],
+  "dacnomania": [
+   "奇物"
+  ],
+  "egomania": [
+   "奇物"
+  ],
+  "hylomania": [
+   "奇物"
+  ],
+  "sitiomania": [
+   "奇物"
+  ],
+  "plutomania": [
+   "奇物"
+  ],
+  "necromania": [
+   "奇物"
+  ],
+  "dipsomania": [
+   "奇物"
+  ],
+  "paranormania": [
+   "奇物"
+  ],
+  "demonomania": [
+   "奇物"
+  ],
+  "hagiomania": [
+   "奇物"
+  ],
+  "compulsive": [
+   "奇物"
+  ],
+  "corvids_curiosity": [
+   "奇物"
+  ],
+  "corvids_appetite": [
+   "奇物",
+   "耗粮"
+  ],
+  "alcoholism": [
+   "活动限制"
+  ],
+  "gambler": [
+   "活动限制"
+  ],
+  "love_interest": [
+   "活动限制"
+  ],
+  "enlightened": [
+   "活动限制"
+  ],
+  "god_fearing": [
+   "活动限制"
+  ],
+  "flagellant": [
+   "活动限制"
+  ],
+  "resolution": [
+   "活动限制"
+  ],
+  "known_cheat": [
+   "活动限制"
+  ],
+  "deviant_tastes": [
+   "活动限制"
+  ],
+  "unquiet_mind": [
+   "活动限制"
+  ],
+  "witness": [
+   "活动限制"
+  ],
+  "faithless": [
+   "活动限制"
+  ],
+  "bad_gambler": [
+   "城镇活动"
+  ],
+  "skilled_gambler": [
+   "城镇活动"
+  ],
+  "meditator": [
+   "城镇活动",
+   "扎营"
+  ],
+  "weapons_haggler": [
+   "升级折扣"
+  ],
+  "armor_haggler": [
+   "升级折扣"
+  ],
+  "nymphomania": [
+   "城镇活动"
+  ],
+  "fast_healer": [
+   "扎营"
+  ],
+  "stout": [
+   "扎营"
+  ],
+  "gift_of_the_healer": [
+   "扎营"
+  ],
+  "ruins_explorer": [
+   "侦察"
+  ],
+  "warren_explorer": [
+   "侦察"
+  ],
+  "weald_explorer": [
+   "侦察"
+  ],
+  "cove_explorer": [
+   "侦察"
+  ],
+  "ruins_scrounger": [
+   "侦察"
+  ],
+  "warren_scrounger": [
+   "侦察"
+  ],
+  "weald_scrounger": [
+   "侦察"
+  ],
+  "cove_scrounger": [
+   "侦察"
+  ],
+  "stomach_cramp": [
+   "扎营"
+  ],
+  "bulimic": [
+   "扎营"
+  ],
+  "tapeworm": [
+   "耗粮"
+  ]
+ }
+}
